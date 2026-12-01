@@ -10,7 +10,10 @@
 
 #### **`WHITE PAPER`**
 
-[![STATUS --> BETA-0.03.2026](https://img.shields.io/badge/STATUS-BETA--0.03.2026-7bf2ff?style=flat-square)](#project-information)
+**Version policy -->** `1.0.0-beta.1` is a KUZAI-CHAT pre-release, with the UI header showing `BETA 1.0.0`. It is independent of KUZAI.ORG release numbering. `1.0.0` is reserved for a validated stable release.
+
+
+[![STATUS --> 1.0.0-beta.1](https://img.shields.io/badge/STATUS-1.0.0--beta.1-7bf2ff?style=flat-square)](#project-information)
 [![DEPLOYMENT --> LOCAL, SELF-HOSTED, MODULAR](https://img.shields.io/badge/DEPLOYMENT-LOCAL%20%7C%20SELF--HOSTED%20%7C%20MODULAR-8fc4ff?style=flat-square)](#project-information)
 [![RUNTIME --> LLAMA.CPP](https://img.shields.io/badge/RUNTIME-LLAMA.CPP-c19cff?style=flat-square)](#deployment)
 [![PLATFORM --> LINUX](https://img.shields.io/badge/PLATFORM-LINUX-fbfdff?style=flat-square&logo=linux&logoColor=000000)](#deployment)
@@ -29,7 +32,7 @@
 |---|---|
 | **PROJECT** | KUZAI AI |
 | **ECOSYSTEM** | KUZ NETWORK |
-| **STATUS** | BETA-0.03.2026 |
+| **STATUS** | 1.0.0-beta.1 |
 | **DEPLOYMENT** | LOCAL / SELF-HOSTED / MODULAR |
 | **INFERENCE** | LOCAL LLAMA.CPP RUNTIME |
 | **WEB SEARCH** | LOCAL SEARXNG SERVICE |
