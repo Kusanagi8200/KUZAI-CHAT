@@ -2,7 +2,7 @@
 
 #### **`COMPLETE INSTALLATION OF A LOCAL, AUTONOMOUS, AND EXTENSIBLE AI ASSISTANT.`**
 
-[![GITHUB](https://img.shields.io/badge/GITHUB-555555?style=flat-square&logo=github&logoColor=white)](https://github.com/Kusanagi8200/KUZAI-CHAT)&#8202;![KUZAI-CHAT](https://img.shields.io/badge/KUZAI--CHAT-FFFFFF?style=flat-square)&#8202;![LINUX](https://img.shields.io/badge/LINUX-2EA043?style=flat-square)&#8202;![APACHE2](https://img.shields.io/badge/APACHE2-2EA043?style=flat-square)&#8202;![PHP](https://img.shields.io/badge/PHP-2EA043?style=flat-square)&#8202;![LLAMA.CPP](https://img.shields.io/badge/LLAMA.CPP-2EA043?style=flat-square)&#8202;![SEARXNG](https://img.shields.io/badge/SEARXNG-2EA043?style=flat-square)&#8202;![PIPER TTS](https://img.shields.io/badge/PIPER%20TTS-555555?style=flat-square)&#8202;![BETA-0.03.2026](https://img.shields.io/badge/BETA--0.03.2026-D73A49?style=flat-square)
+[![GITHUB](https://img.shields.io/badge/GITHUB-555555?style=flat-square&logo=github&logoColor=white)](https://github.com/Kusanagi8200/KUZAI-CHAT)&#8202;![KUZAI-CHAT](https://img.shields.io/badge/KUZAI--CHAT-FFFFFF?style=flat-square)&#8202;![LINUX](https://img.shields.io/badge/LINUX-2EA043?style=flat-square)&#8202;![APACHE2](https://img.shields.io/badge/APACHE2-2EA043?style=flat-square)&#8202;![PHP](https://img.shields.io/badge/PHP-2EA043?style=flat-square)&#8202;![LLAMA.CPP](https://img.shields.io/badge/LLAMA.CPP-2EA043?style=flat-square)&#8202;![SEARXNG](https://img.shields.io/badge/SEARXNG-2EA043?style=flat-square)&#8202;![PIPER TTS](https://img.shields.io/badge/PIPER%20TTS-555555?style=flat-square)&#8202;![1.0.0-beta.1](https://img.shields.io/badge/1.0.0--beta.1-D73A49?style=flat-square)
 
 ------------------------------------------------------------------------
 
@@ -10,9 +10,13 @@
 
 ------------------------------------------------------------------------
 
+**Release version -->** `1.0.0-beta.1` (pre-release, not stable).  
+**Header label -->** `A KUZ NETWORK SOLUTION - BETA 1.0.0`.  
+**Version policy -->** The `1.0.0-beta.N` sequence tracks beta releases of KUZAI-CHAT independently of KUZAI.ORG. The first stable release will be `1.0.0` only after functional, security and deployment validation. The year is not part of the release number.
+
 #### **`WHITE PAPER`**
 
-[![STATUS --> BETA-0.03.2026](https://img.shields.io/badge/STATUS-BETA--0.03.2026-7bf2ff?style=flat-square)](#project-information)
+[![STATUS --> 1.0.0-beta.1](https://img.shields.io/badge/STATUS-1.0.0--beta.1-7bf2ff?style=flat-square)](#project-information)
 [![DEPLOYMENT --> LOCAL, SELF-HOSTED, MODULAR](https://img.shields.io/badge/DEPLOYMENT-LOCAL%20%7C%20SELF--HOSTED%20%7C%20MODULAR-8fc4ff?style=flat-square)](#project-information)
 [![RUNTIME --> LLAMA.CPP](https://img.shields.io/badge/RUNTIME-LLAMA.CPP-c19cff?style=flat-square)](#deployment)
 [![PLATFORM --> LINUX](https://img.shields.io/badge/PLATFORM-LINUX-fbfdff?style=flat-square&logo=linux&logoColor=000000)](#deployment)
@@ -31,7 +35,7 @@
 |---|---|
 | **PROJECT** | KUZAI AI |
 | **ECOSYSTEM** | KUZ NETWORK |
-| **STATUS** | BETA-0.03.2026 |
+| **STATUS** | 1.0.0-beta.1 |
 | **DEPLOYMENT** | LOCAL / SELF-HOSTED / MODULAR |
 | **INFERENCE** | LOCAL LLAMA.CPP RUNTIME |
 | **WEB SEARCH** | LOCAL SEARXNG SERVICE |
