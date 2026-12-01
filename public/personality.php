@@ -1910,7 +1910,7 @@ body.personality-page-body
 
         <div class="header-title-block" aria-label="Project title">
             <h1 class="header-title-block__title">KUZAI - THE LOCAL AI</h1>
-            <p class="header-title-block__meta">A KUZ NETWORK SOLUTION - BETA-0.03.2026</p>
+            <p class="header-title-block__meta"><?= $brandLine ?></p>
         </div>
 
         <div class="topbar-meta site-header-runtime" aria-label="Runtime status">

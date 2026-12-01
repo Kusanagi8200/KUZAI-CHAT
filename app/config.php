@@ -5,9 +5,9 @@ declare(strict_types=1);
 return [
     'app' => [
         'name' => 'KUZAI',
-        'brand_line' => 'A KUZ NETWORK SOLUTION - Beta-0.01.2026',
+        'brand_line' => 'A KUZ NETWORK SOLUTION - BETA 1.0.0',
         'subtitle' => '/LOCAL AI WEB TOOLS/',
-        'version' => '0.1.0',
+        'version' => '1.0.0-beta.1',
         'timezone' => 'Europe/Paris',
     ],
 
