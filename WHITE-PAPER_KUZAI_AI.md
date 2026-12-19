@@ -234,6 +234,10 @@ WEB OFF keeps the request inside local model knowledge, uploaded files, active p
 
 WEB ON automatically performs web search before final generation, displays the selected sources, and injects their context into the request sent to llama.cpp.
 
+**Operational reference (2026-12-19, STEP 08 FINAL):** SearXNG `2026.4.24+a7ac696b4` on `127.0.0.1:8888`, with Bing and Yandex only. Google and all other engines are disabled. Direct search tests passed 12/12; browser integration was operator-confirmed. Automated application HTTP validation was not confirmed. See the [final GOGIT report](https://github.com/Kusanagi8200/KUZAI-CHAT/blob/a29e5ff59b824b1591392a35fdc66147e9a72308/reports/assistant-results/latest.json).
+
+Source relevance and entity disambiguation remain improvement areas; independent browser retrieval and local web indexing are deferred.
+
 Search traffic may reach external search engines, but final answer generation remains local.
 
 - Explicit WEB OFF and WEB ON mode.

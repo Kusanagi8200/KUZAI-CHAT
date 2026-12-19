@@ -1,6 +1,10 @@
 #### **`KUZAI - INSTALLATION AND APPLICATION DEVELOPMENT PROCESS`**
 
 ------------------------------------------------------------------------
+**Operational reference (2026-12-19, STEP 08 FINAL):** SearXNG `2026.4.24+a7ac696b4` on `127.0.0.1:8888`, with Bing and Yandex only. Google and all other engines are disabled. Direct search tests passed 12/12; browser integration was operator-confirmed. Automated application HTTP validation was not confirmed. See the [final GOGIT report](https://github.com/Kusanagi8200/KUZAI-CHAT/blob/a29e5ff59b824b1591392a35fdc66147e9a72308/reports/assistant-results/latest.json).
+
+**Installation guide status:** Historical installation and application code examples below are not a current deployment snapshot. Some examples contain malformed `-->` separators; use the tracked application files and validate commands before execution. Do not replay installation steps over an existing production system.
+
 #### **`GLOBAL SYNOPTIC`**
 
 <picture>
@@ -55,7 +59,7 @@ storage/conversations            systemd -->  searxng.service
                                         |
                                         v
                                  [ SEARCH ENGINES ]
-                                 Google / DuckDuckGo / Startpage
+                                 Bing / Yandex
                                         |
                                         v
                                  [ WEB RESULTS ]
@@ -2465,85 +2469,31 @@ PY
 
 #### **`STEP 13 - SEARXNG CONFIGURATION`**
 
-Create `/etc/searxng/settings.yml`.
+For an existing installation, back up /etc/searxng/settings.yml with a timestamp and verify its SHA-256 before editing. Preserve the existing local secret and other validated settings. For a fresh installation generate a unique secret locally with openssl rand -hex 32; never commit it.
 
-```bash
-mkdir -p /etc/searxng
-chown root --> searxng /etc/searxng
-chmod 750 /etc/searxng
+Apply the following YAML settings (merge into the existing configuration, not a complete replacement):
 
-SECRET_KEY="$(openssl rand -hex 32)"
-
-cat > /etc/searxng/settings.yml <<'SEARXCONF'
-use_default_settings -->  true
-
-server --> 
-  bind_address -->  "127.0.0.1"
-  port -->  8888
-  secret_key -->  "CHANGE_ME_WITH_OPENSSL_RAND_HEX_32"
-  base_url -->  false
-  limiter -->  false
-  image_proxy -->  false
-
-search --> 
-  safe_search -->  0
-  autocomplete -->  ""
-  default_lang -->  "en"
-  formats --> 
+```yaml
+use_default_settings:
+  engines:
+    keep_only:
+      - bing
+      - yandex
+server:
+  bind_address: "127.0.0.1"
+  port: 8888
+search:
+  formats:
     - html
     - json
-
-ui --> 
-  static_use_hash -->  true
-
-redis --> 
-  url -->  false
-
-plugins --> 
-  searx.plugins.tracker_url_remover.SXNGPlugin --> 
-    active -->  false
-
-engines --> 
-  - name -->  wikidata
-    inactive -->  true
-
-  - name -->  ahmia
-    inactive -->  true
-
-  - name -->  torch
-    inactive -->  true
-
-  - name -->  karmasearch
-    inactive -->  true
-
-  - name -->  karmasearch images
-    inactive -->  true
-
-  - name -->  karmasearch videos
-    inactive -->  true
-
-  - name -->  karmasearch news
-    inactive -->  true
-
-  - name -->  brave
-    inactive -->  true
-
-  - name -->  brave.images
-    inactive -->  true
-
-  - name -->  brave.videos
-    inactive -->  true
-
-  - name -->  brave.news
-    inactive -->  true
-SEARXCONF
-
-sed -i "s/CHANGE_ME_WITH_OPENSSL_RAND_HEX_32/${SECRET_KEY}/" /etc/searxng/settings.yml
-chown root --> searxng /etc/searxng/settings.yml
-chmod 640 /etc/searxng/settings.yml
+engines:
+  - name: bing
+    disabled: false
+  - name: yandex
+    disabled: false
 ```
 
-This configuration enables `json`, disables the `tracker_url_remover` plugin that generated a runtime error, and disables noisy or unnecessary engines for this installation -->  `wikidata`, `ahmia`, `torch`, `karmasearch`, and `brave`.
+Validate the effective configuration with the installed SearXNG version before an authorized restart. Confirm /config lists only Bing and Yandex as enabled and test both engines individually and together using JSON search. Do not deploy the historical exported settings file unchanged.
 
 ------------------------------------------------------------------------
 
@@ -2782,7 +2732,7 @@ Expected result -->
       "title" -->  "OpenAI | OpenAI",
       "url" -->  "https --> //openai.com/",
       "content" -->  "...",
-      "engine" -->  "google"
+      "engine" -->  "bing"
     }
   ]
 }

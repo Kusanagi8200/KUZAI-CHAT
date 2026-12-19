@@ -537,6 +537,8 @@ No unnecessary SPEAK / STOP AUDIO buttons appear before a real response.
 
 KUZAI uses SearXNG for local web search.
 
+**Operational reference (2026-12-19, STEP 08 FINAL):** SearXNG `2026.4.24+a7ac696b4` on `127.0.0.1:8888`, with Bing and Yandex only. Google and all other engines are disabled. Direct search tests passed 12/12; browser integration was operator-confirmed. Automated application HTTP validation was not confirmed. See the [final GOGIT report](https://github.com/Kusanagi8200/KUZAI-CHAT/blob/a29e5ff59b824b1591392a35fdc66147e9a72308/reports/assistant-results/latest.json).
+
 Search chain --> 
 
 ```text

@@ -252,6 +252,7 @@ Search traffic may reach external search engines, but final answer generation re
 - Existing deployment synchronization mechanism retained.
 - Source relevance and entity disambiguation remain areas for improvement.
 - Independent browser engine and local web indexing are deferred.
+- Automated application HTTP validation was not confirmed; see the [final GOGIT report](https://github.com/Kusanagi8200/KUZAI-CHAT/blob/a29e5ff59b824b1591392a35fdc66147e9a72308/reports/assistant-results/latest.json).
 
 
 - Explicit WEB OFF and WEB ON mode.
