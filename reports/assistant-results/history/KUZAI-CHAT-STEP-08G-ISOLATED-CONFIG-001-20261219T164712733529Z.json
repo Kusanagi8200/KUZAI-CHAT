@@ -1,0 +1,20 @@
+{
+  "NEXT_ACTION": "START_ISOLATED_GOOGLE_TEST",
+  "STEP_ID": "KUZAI-CHAT-STEP-08G-ISOLATED-CONFIG-001",
+  "STEP_STATUS": "PASS",
+  "WORKTREE_BEFORE": "CLEAN",
+  "backup_sha256": "PASS",
+  "bind_address": "127.0.0.1",
+  "configuration": "/opt/searxng-next/settings-test.yml",
+  "configuration_validation": "PASS",
+  "created_utc": "2026-12-19T16:47:12.733529+00:00",
+  "production_modified": false,
+  "production_restarted": false,
+  "schema": 1,
+  "test_engines": [
+    "google",
+    "bing"
+  ],
+  "test_port": 8889,
+  "test_service_started": false
+}
