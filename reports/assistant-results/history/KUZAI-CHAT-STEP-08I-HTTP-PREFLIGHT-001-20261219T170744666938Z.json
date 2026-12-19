@@ -1,0 +1,28 @@
+{
+  "NEXT_ACTION": "HTTP_ENDPOINT_VALIDATION",
+  "STEP_ID": "KUZAI-CHAT-STEP-08I-HTTP-PREFLIGHT-001",
+  "STEP_STATUS": "PASS",
+  "WORKTREE_BEFORE": "CLEAN",
+  "apache_configuration": "PASS",
+  "apache_listeners": [
+    "LISTEN 0      511                *:80              *:*    users:((\"apache2\",pid=10929,fd=4),(\"apache2\",pid=10928,fd=4),(\"apache2\",pid=10927,fd=4),(\"apache2\",pid=1110,fd=4),(\"apache2\",pid=1109,fd=4),(\"apache2\",pid=1108,fd=4),(\"apache2\",pid=1107,fd=4),(\"apache2\",pid=1106,fd=4),(\"apache2\",pid=1104,fd=4))"
+  ],
+  "created_utc": "2026-12-19T17:07:44.666938+00:00",
+  "production_modified": false,
+  "schema": 1,
+  "virtualhosts": [
+    "VirtualHost configuration:",
+    "*:80                   10.141.52.19 (/etc/apache2/sites-enabled/kuzchat-llm-duo.conf:1)",
+    "ServerRoot: \"/etc/apache2\"",
+    "Main DocumentRoot: \"/var/www/html\"",
+    "Main ErrorLog: \"/var/log/apache2/error.log\"",
+    "Mutex default: dir=\"/var/run/apache2/\" mechanism=default ",
+    "Mutex mpm-accept: using_defaults",
+    "Mutex watchdog-callback: using_defaults",
+    "PidFile: \"/var/run/apache2/apache2.pid\"",
+    "Define: DUMP_VHOSTS",
+    "Define: DUMP_RUN_CFG",
+    "User: name=\"www-data\" id=33",
+    "Group: name=\"www-data\" id=33"
+  ]
+}
