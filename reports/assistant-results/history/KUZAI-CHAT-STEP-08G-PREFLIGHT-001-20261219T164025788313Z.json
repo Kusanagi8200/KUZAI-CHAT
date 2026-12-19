@@ -1,0 +1,80 @@
+{
+  "NEXT_ACTION": "FULL_BACKUP",
+  "STEP_ID": "KUZAI-CHAT-STEP-08G-PREFLIGHT-001",
+  "STEP_STATUS": "PASS",
+  "WORKTREE_BEFORE": "CLEAN",
+  "bing_before": {
+    "engine_failures": [],
+    "http_status": 200,
+    "infobox_count": 0,
+    "result_engines": [
+      "bing"
+    ],
+    "results_count": 10,
+    "status": "PASS"
+  },
+  "checks": {
+    "configuration_exists": true,
+    "python_detected": true,
+    "service_active": true,
+    "source_exists": true
+  },
+  "configuration_size": {
+    "exit_code": 0,
+    "output": "3999\t/etc/searxng"
+  },
+  "created_utc": "2026-12-19T16:40:25.788313+00:00",
+  "free_disk_bytes": 898174656512,
+  "google_before": {
+    "engine_failures": [],
+    "http_status": 200,
+    "infobox_count": 0,
+    "result_engines": [],
+    "results_count": 0,
+    "status": "NO_RESULTS"
+  },
+  "python_environments": [
+    {
+      "path": "/opt/searxng/venv/bin/python",
+      "pip_check": {
+        "exit_code": 0,
+        "output": "No broken requirements found."
+      },
+      "version": {
+        "exit_code": 0,
+        "output": "Python 3.12.3"
+      }
+    },
+    {
+      "path": "/opt/searxng/venv/bin/python3",
+      "pip_check": {
+        "exit_code": 0,
+        "output": "No broken requirements found."
+      },
+      "version": {
+        "exit_code": 0,
+        "output": "Python 3.12.3"
+      }
+    }
+  ],
+  "schema": 1,
+  "service": {
+    "exit_code": 0,
+    "output": "MainPID=1182\nWorkingDirectory=/opt/searxng/src\nUser=searxng\nGroup=searxng\nActiveState=active\nFragmentPath=/etc/systemd/system/searxng.service"
+  },
+  "source_git": {
+    "branch": {
+      "exit_code": 128,
+      "output": ""
+    },
+    "clean": false,
+    "head": {
+      "exit_code": 128,
+      "output": ""
+    }
+  },
+  "source_size": {
+    "exit_code": 0,
+    "output": "288574491\t/opt/searxng"
+  }
+}

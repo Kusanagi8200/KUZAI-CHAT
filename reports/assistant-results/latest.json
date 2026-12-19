@@ -1,87 +1,80 @@
 {
-  "NEXT_ACTION": "REVIEW_GOOGLE_UPSTREAM_FIXES",
-  "STEP_ID": "KUZAI-CHAT-STEP-08F-GOOGLE-UPSTREAM-001",
+  "NEXT_ACTION": "FULL_BACKUP",
+  "STEP_ID": "KUZAI-CHAT-STEP-08G-PREFLIGHT-001",
   "STEP_STATUS": "PASS",
   "WORKTREE_BEFORE": "CLEAN",
-  "created_utc": "2026-12-19T16:39:01.895415+00:00",
-  "google_commit_history": [
+  "bing_before": {
+    "engine_failures": [],
+    "http_status": 200,
+    "infobox_count": 0,
+    "result_engines": [
+      "bing"
+    ],
+    "results_count": 10,
+    "status": "PASS"
+  },
+  "checks": {
+    "configuration_exists": true,
+    "python_detected": true,
+    "service_active": true,
+    "source_exists": true
+  },
+  "configuration_size": {
+    "exit_code": 0,
+    "output": "3999\t/etc/searxng"
+  },
+  "created_utc": "2026-12-19T16:40:25.788313+00:00",
+  "free_disk_bytes": 898174656512,
+  "google_before": {
+    "engine_failures": [],
+    "http_status": 200,
+    "infobox_count": 0,
+    "result_engines": [],
+    "results_count": 0,
+    "status": "NO_RESULTS"
+  },
+  "python_environments": [
     {
-      "date": "2026-11-17T03:17:01Z",
-      "message": "[fix] engines: google replace Nokia wml (#6892)",
-      "sha": "cf3c20177b661d37c1b20562944861c962e8261a"
+      "path": "/opt/searxng/venv/bin/python",
+      "pip_check": {
+        "exit_code": 0,
+        "output": "No broken requirements found."
+      },
+      "version": {
+        "exit_code": 0,
+        "output": "Python 3.12.3"
+      }
     },
     {
-      "date": "2026-09-04T08:16:09Z",
-      "message": "[mod] network: migrate to curl_cffi",
-      "sha": "be836e614a2f2e7512e2e1915a0bc37d51ee865c"
-    },
-    {
-      "date": "2026-08-22T03:00:06Z",
-      "message": "[fix] google: use Nokia UA (#6546)",
-      "sha": "a4cb7df053ea1ebb657ba0d83ecc6b7623b0ff04"
-    },
-    {
-      "date": "2026-07-05T10:07:23Z",
-      "message": "[chore] Google (HTML) engine: remove obsolete GSA User-Agents (#6366)",
-      "sha": "fd5eb84a378e30f90e363ace0223ca9e609f12f3"
-    },
-    {
-      "date": "2026-07-05T09:50:23Z",
-      "message": "[feat] engines: add google cse engine (#6364)",
-      "sha": "1cdf01a71916e67352eb7e6d60ddfdeb62f5f1a2"
-    },
-    {
-      "date": "2026-06-15T08:52:00Z",
-      "message": "[fix] set language_support for engines with languages in traits (#6258)",
-      "sha": "cf1410af8d794793c8af02b97d3e1cf3bc7a7dda"
-    },
-    {
-      "date": "2026-05-15T07:25:13Z",
-      "message": "[fix] google: improve CAPTCHA detection (#5922)",
-      "sha": "790683bbd738dcf1e725f748f263a6fa43959305"
-    }
-  ],
-  "modules": [
-    {
-      "identical": false,
-      "local_path": "/opt/searxng/src/searx/engines/google.py",
-      "local_sha256": "f3d1bdc293aa48fbc248539987c2d4a618da8f541bb8dffc9391612f4f9d7a64",
-      "local_xpath_lines": [
-        "eval_xpath,",
-        "eval_xpath_getindex,",
-        "eval_xpath_list,",
-        "# specific xpath variables",
-        "suggestion_xpath = '//div[contains(@class, \"gGQDvd iIWm4b\")]//a'",
-        "for result in eval_xpath_list(dom, '//a[@data-ved and not(@class)]'):",
-        "title_tag = eval_xpath_getindex(result, './/div[@style]', 0, default=None)",
-        "logger.debug(\"ignoring item from the result_xpath list: missing title\")",
-        "'ignoring item from the result_xpath list: missing url of title \"%s\"',",
-        "content_nodes = eval_xpath(result, '../..//div[contains(@class, \"ilUpNd H66NU aSRlid\")]')",
-        "for script in item.xpath(\".//script\"):",
-        "xpath_image = eval_xpath_getindex(result, './/img', index=0, default=None)",
-        "if xpath_image is not None:",
-        "thumbnail = xpath_image.get(\"src\")",
-        "img_id = xpath_image.get(\"id\")",
-        "for suggestion in eval_xpath_list(dom, suggestion_xpath):",
-        "for x in eval_xpath_list(dom, \"//select[@name='hl']/option\"):",
-        "for x in eval_xpath_list(dom, \"//select[@name='gl']/option\"):"
-      ],
-      "upstream_sha256": "d70875875bbef5ef7a4273eb7f75cc242f1afbd5735b9644569c759dff05c13b"
+      "path": "/opt/searxng/venv/bin/python3",
+      "pip_check": {
+        "exit_code": 0,
+        "output": "No broken requirements found."
+      },
+      "version": {
+        "exit_code": 0,
+        "output": "Python 3.12.3"
+      }
     }
   ],
   "schema": 1,
-  "upstream_branch": "master",
-  "upstream_commit": "d32e8c0b9d3457cb8fac222ab7696fe0dd1a7504",
-  "upstream_xpath_lines": [
-    "eval_xpath_getindex,",
-    "eval_xpath_list,",
-    "suggestion_xpath = '//table[contains(@class, \"HExoMb\")]//a[contains(@class, \"ZWRArf\")]'",
-    "eval_xpath_getindex(",
-    "for card in eval_xpath_list(dom, '//div[contains(@class, \"zMzFAb\") and .//a[contains(@class, \"fuLhoc\")]]'):",
-    "url = unwrap_google_url(eval_xpath_getindex(card, './/a[contains(@class, \"fuLhoc\")]/@href', 0))",
-    "title = extract_text(eval_xpath_getindex(card, './/span[contains(@class, \"CVA68e\")]', 0, default=\"\"))",
-    "for suggestion in eval_xpath_list(dom, suggestion_xpath):",
-    "for x in eval_xpath_list(dom, \"//select[@name='hl']/option\"):",
-    "for x in eval_xpath_list(dom, \"//select[@name='gl']/option\"):"
-  ]
+  "service": {
+    "exit_code": 0,
+    "output": "MainPID=1182\nWorkingDirectory=/opt/searxng/src\nUser=searxng\nGroup=searxng\nActiveState=active\nFragmentPath=/etc/systemd/system/searxng.service"
+  },
+  "source_git": {
+    "branch": {
+      "exit_code": 128,
+      "output": ""
+    },
+    "clean": false,
+    "head": {
+      "exit_code": 128,
+      "output": ""
+    }
+  },
+  "source_size": {
+    "exit_code": 0,
+    "output": "288574491\t/opt/searxng"
+  }
 }
