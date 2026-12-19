@@ -1,0 +1,43 @@
+{
+  "NEXT_ACTION": "NONE",
+  "PROJECT_STATUS": "PAUSED",
+  "STEP_ID": "KUZAI-CHAT-STEP-08-FINAL",
+  "STEP_STATUS": "PASS",
+  "WORKTREE_BEFORE": "CLEAN",
+  "active_engines": {
+    "bing": true,
+    "yandex": true
+  },
+  "application_worktree": "CLEAN",
+  "automated_http_validation": "NOT_CONFIRMED",
+  "bing": {
+    "engine_failures": [],
+    "http_status": 200,
+    "infobox_count": 0,
+    "result_engines": [
+      "bing"
+    ],
+    "results_count": 10,
+    "status": "PASS"
+  },
+  "browser_engine_project": "DEFERRED",
+  "browser_validation": "OPERATOR_CONFIRMED",
+  "created_utc": "2026-12-19T17:21:18.758035+00:00",
+  "deployment_identical_files": 27,
+  "documentation_commit": "289b2663b4537ca171f451fc0766566c6b3c6569",
+  "git_sync": "PASS",
+  "previous_search_tests": "12/12 PASS",
+  "production_modified": false,
+  "schema": 1,
+  "searxng_version": "2026.4.24+a7ac696b4",
+  "source_relevance": "FUTURE_IMPROVEMENT",
+  "test_installation_retired": true,
+  "yandex": {
+    "engine_failures": [],
+    "http_status": 200,
+    "infobox_count": 0,
+    "result_engines": [],
+    "results_count": 10,
+    "status": "PASS"
+  }
+}
