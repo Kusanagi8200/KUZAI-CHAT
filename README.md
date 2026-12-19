@@ -239,6 +239,21 @@ WEB ON automatically performs web search before final generation, displays the s
 
 Search traffic may reach external search engines, but final answer generation remains local.
 
+**VALIDATED WEB SEARCH CONFIGURATION — 2026-12-19**
+
+- Production SearXNG version: `2026.4.24+a7ac696b4`.
+- Active search engines: Bing and Yandex only.
+- Google and other engines are disabled.
+- Production endpoint remains `127.0.0.1:8888`.
+- Individual, combined and default search validation: 12/12 PASS.
+- Browser-based web search and local model source integration confirmed by operator testing.
+- Experimental SearXNG upgrade archived and retired.
+- Repository-to-web deployment comparison: 27/27 public files identical.
+- Existing deployment synchronization mechanism retained.
+- Source relevance and entity disambiguation remain areas for improvement.
+- Independent browser engine and local web indexing are deferred.
+
+
 - Explicit WEB OFF and WEB ON mode.
 - Automatic search before generation when WEB ON is active.
 - Locally hosted SearXNG integration.
