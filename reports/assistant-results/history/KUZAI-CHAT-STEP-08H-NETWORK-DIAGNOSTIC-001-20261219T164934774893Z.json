@@ -1,0 +1,205 @@
+{
+  "NEXT_ACTION": "REVIEW_NETWORK_AND_ACCESS_DENIAL",
+  "STEP_ID": "KUZAI-CHAT-STEP-08H-NETWORK-DIAGNOSTIC-001",
+  "STEP_STATUS": "PASS",
+  "WORKTREE_BEFORE": "CLEAN",
+  "access_denied_references": [
+    {
+      "code": "class SearxEngineAccessDeniedException(SearxEngineResponseException):",
+      "file": "exceptions.py",
+      "line": 60
+    },
+    {
+      "code": "def __init__(self, suspended_time: int | None = None, message: str = 'Access denied'):",
+      "file": "exceptions.py",
+      "line": 67
+    },
+    {
+      "code": ":param message: Internal message.  Defaults to ``Access denied``",
+      "file": "exceptions.py",
+      "line": 73
+    },
+    {
+      "code": "class SearxEngineCaptchaException(SearxEngineAccessDeniedException):",
+      "file": "exceptions.py",
+      "line": 88
+    },
+    {
+      "code": "class SearxEngineTooManyRequestsException(SearxEngineAccessDeniedException):",
+      "file": "exceptions.py",
+      "line": 99
+    },
+    {
+      "code": "'searx.exceptions.SearxEngineAccessDeniedException': gettext(\"access denied\"),",
+      "file": "webutils.py",
+      "line": 58
+    },
+    {
+      "code": "from searx.exceptions import SearxEngineAPIException, SearxEngineAccessDeniedException",
+      "file": "engines/pexels.py",
+      "line": 12
+    },
+    {
+      "code": "except (SearxEngineAPIException, SearxEngineAccessDeniedException) as e:",
+      "file": "engines/pexels.py",
+      "line": 95
+    },
+    {
+      "code": "from searx.exceptions import SearxEngineAccessDeniedException, SearxEngineException",
+      "file": "engines/public_domain_image_archive.py",
+      "line": 11
+    },
+    {
+      "code": "raise SearxEngineAccessDeniedException()",
+      "file": "engines/public_domain_image_archive.py",
+      "line": 120
+    },
+    {
+      "code": "from searx.exceptions import SearxEngineAccessDeniedException",
+      "file": "engines/seznam.py",
+      "line": 6
+    },
+    {
+      "code": "raise SearxEngineAccessDeniedException()",
+      "file": "engines/seznam.py",
+      "line": 49
+    },
+    {
+      "code": "from searx.exceptions import SearxEngineAPIException, SearxEngineCaptchaException, SearxEngineAccessDeniedException",
+      "file": "engines/baidu.py",
+      "line": 18
+    },
+    {
+      "code": "raise SearxEngineAccessDeniedException(data.get(\"message\", \"Forbid spider access\"))",
+      "file": "engines/baidu.py",
+      "line": 137
+    },
+    {
+      "code": "SearxEngineAccessDeniedException,",
+      "file": "engines/qwant.py",
+      "line": 58
+    },
+    {
+      "code": "raise SearxEngineAccessDeniedException()",
+      "file": "engines/qwant.py",
+      "line": 190
+    },
+    {
+      "code": "from searx.exceptions import SearxEngineCaptchaException, SearxEngineAccessDeniedException",
+      "file": "engines/google_scholar.py",
+      "line": 39
+    },
+    {
+      "code": "raise SearxEngineAccessDeniedException(",
+      "file": "engines/google_scholar.py",
+      "line": 102
+    },
+    {
+      "code": "SearxEngineAccessDeniedException,",
+      "file": "metrics/error_recorder.py",
+      "line": 14
+    },
+    {
+      "code": "if isinstance(exc, SearxEngineAccessDeniedException):",
+      "file": "metrics/error_recorder.py",
+      "line": 135
+    },
+    {
+      "code": "SearxEngineAccessDeniedException,",
+      "file": "network/raise_for_httperror.py",
+      "line": 8
+    },
+    {
+      "code": "raise SearxEngineAccessDeniedException(",
+      "file": "network/raise_for_httperror.py",
+      "line": 43
+    },
+    {
+      "code": "searx.exceptions.SearxEngineAccessDeniedException: raise when the HTTP status code is 402 or 403.",
+      "file": "network/raise_for_httperror.py",
+      "line": 66
+    },
+    {
+      "code": "raise SearxEngineAccessDeniedException(message='HTTP error ' + str(resp.status_code))",
+      "file": "network/raise_for_httperror.py",
+      "line": 73
+    },
+    {
+      "code": "from searx.exceptions import SearxEngineAccessDeniedException",
+      "file": "search/processors/abstract.py",
+      "line": 17
+    },
+    {
+      "code": "if isinstance(exception_or_message, SearxEngineAccessDeniedException):",
+      "file": "search/processors/abstract.py",
+      "line": 203
+    },
+    {
+      "code": "SearxEngineAccessDeniedException,",
+      "file": "search/processors/online.py",
+      "line": 15
+    },
+    {
+      "code": "SearxEngineAccessDeniedException,",
+      "file": "search/processors/online.py",
+      "line": 281
+    }
+  ],
+  "created_utc": "2026-12-19T16:49:34.774893+00:00",
+  "metrics_format": "HTTP_CODE REDIRECTS SECONDS BYTES",
+  "network_modified": false,
+  "network_tests": [
+    {
+      "curl_exit": 0,
+      "family": "-4",
+      "metrics": "200 0 0.366909 90086",
+      "target": "google_home"
+    },
+    {
+      "curl_exit": 0,
+      "family": "-4",
+      "metrics": "200 0 0.547331 93748",
+      "target": "google_search"
+    },
+    {
+      "curl_exit": 0,
+      "family": "-4",
+      "metrics": "200 0 0.277787 119286",
+      "target": "bing_search"
+    },
+    {
+      "curl_exit": 0,
+      "family": "-6",
+      "metrics": "200 0 0.351540 90138",
+      "target": "google_home"
+    },
+    {
+      "curl_exit": 0,
+      "family": "-6",
+      "metrics": "200 0 0.654285 93604",
+      "target": "google_search"
+    },
+    {
+      "curl_exit": 0,
+      "family": "-6",
+      "metrics": "200 0 0.294827 121736",
+      "target": "bing_search"
+    }
+  ],
+  "operator": {
+    "country": "FR",
+    "organization": "AS51207 Free Mobile SAS"
+  },
+  "production_bing": {
+    "engine_failures": [],
+    "http_status": 200,
+    "infobox_count": 0,
+    "result_engines": [
+      "bing"
+    ],
+    "results_count": 10,
+    "status": "PASS"
+  },
+  "production_modified": false,
+  "schema": 1
+}
