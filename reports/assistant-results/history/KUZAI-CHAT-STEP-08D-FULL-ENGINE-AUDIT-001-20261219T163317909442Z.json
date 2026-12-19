@@ -1,0 +1,667 @@
+{
+  "NEXT_ACTION": "REVIEW_ENGINE_SELECTION",
+  "STEP_ID": "KUZAI-CHAT-STEP-08D-FULL-ENGINE-AUDIT-001",
+  "STEP_STATUS": "PASS",
+  "WORKTREE_BEFORE": "CLEAN",
+  "created_utc": "2026-12-19T16:33:17.909442+00:00",
+  "engines_tested": 47,
+  "results": [
+    {
+      "duration_ms": 4491,
+      "engine": "360search",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [
+        "360search"
+      ],
+      "results_count": 6,
+      "status": "PASS",
+      "validated": true
+    },
+    {
+      "duration_ms": 220,
+      "engine": "aol",
+      "engine_failures": [
+        {
+          "engine": "aol",
+          "reason": "OTHER_ERROR"
+        }
+      ],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 195,
+      "engine": "ask",
+      "engine_failures": [
+        {
+          "engine": "ask",
+          "reason": "OTHER_ERROR"
+        }
+      ],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 986,
+      "engine": "baidu",
+      "engine_failures": [
+        {
+          "engine": "baidu",
+          "reason": "OTHER_ERROR"
+        }
+      ],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 374,
+      "engine": "bing",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [
+        "bing"
+      ],
+      "results_count": 10,
+      "status": "PASS",
+      "validated": true
+    },
+    {
+      "duration_ms": 2147,
+      "engine": "boardreader",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 351,
+      "engine": "bpb",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [
+        "bpb"
+      ],
+      "results_count": 1,
+      "status": "PASS",
+      "validated": true
+    },
+    {
+      "duration_ms": 400,
+      "engine": "crowdview",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 6,
+      "engine": "currency",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 357,
+      "engine": "ddg definitions",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 1,
+      "result_engines": [
+        "ddg definitions"
+      ],
+      "results_count": 2,
+      "status": "PASS",
+      "validated": true
+    },
+    {
+      "duration_ms": 7,
+      "engine": "dictzone",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 404,
+      "engine": "duckduckgo",
+      "engine_failures": [
+        {
+          "engine": "duckduckgo",
+          "reason": "CAPTCHA"
+        }
+      ],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 637,
+      "engine": "encyclosearch",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [
+        "encyclosearch"
+      ],
+      "results_count": 15,
+      "status": "PASS",
+      "validated": true
+    },
+    {
+      "duration_ms": 876,
+      "engine": "fynd",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [
+        "fynd"
+      ],
+      "results_count": 10,
+      "status": "PASS",
+      "validated": true
+    },
+    {
+      "duration_ms": 394,
+      "engine": "gmx",
+      "engine_failures": [
+        {
+          "engine": "gmx",
+          "reason": "OTHER_ERROR"
+        }
+      ],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 278,
+      "engine": "google",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 7,
+      "engine": "lingva",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 237,
+      "engine": "mojeek",
+      "engine_failures": [
+        {
+          "engine": "mojeek",
+          "reason": "ACCESS_DENIED"
+        }
+      ],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 7,
+      "engine": "mozhi",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 178,
+      "engine": "mwmbl",
+      "engine_failures": [
+        {
+          "engine": "mwmbl",
+          "reason": "OTHER_ERROR"
+        }
+      ],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 8,
+      "engine": "mymemory translated",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 2837,
+      "engine": "naver",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 778,
+      "engine": "openlibrary",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [
+        "openlibrary"
+      ],
+      "results_count": 10,
+      "status": "PASS",
+      "validated": true
+    },
+    {
+      "duration_ms": 232,
+      "engine": "presearch",
+      "engine_failures": [
+        {
+          "engine": "presearch",
+          "reason": "ACCESS_DENIED"
+        }
+      ],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 7,
+      "engine": "presearch videos",
+      "engine_failures": [
+        {
+          "engine": "presearch videos",
+          "reason": "ACCESS_DENIED"
+        }
+      ],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 2242,
+      "engine": "quark",
+      "engine_failures": [
+        {
+          "engine": "quark",
+          "reason": "OTHER_ERROR"
+        }
+      ],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 209,
+      "engine": "qwant",
+      "engine_failures": [
+        {
+          "engine": "qwant",
+          "reason": "ACCESS_DENIED"
+        }
+      ],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 213,
+      "engine": "searchmysite",
+      "engine_failures": [
+        {
+          "engine": "searchmysite",
+          "reason": "ACCESS_DENIED"
+        }
+      ],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 1771,
+      "engine": "seznam",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [
+        "seznam"
+      ],
+      "results_count": 10,
+      "status": "PASS",
+      "validated": true
+    },
+    {
+      "duration_ms": 1141,
+      "engine": "sogou",
+      "engine_failures": [
+        {
+          "engine": "sogou",
+          "reason": "OTHER_ERROR"
+        }
+      ],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 7,
+      "engine": "startpage",
+      "engine_failures": [
+        {
+          "engine": "startpage",
+          "reason": "CAPTCHA"
+        }
+      ],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 1942,
+      "engine": "tagesschau",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 7,
+      "engine": "tineye",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 591,
+      "engine": "wiby",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [
+        "wiby"
+      ],
+      "results_count": 12,
+      "status": "PASS",
+      "validated": true
+    },
+    {
+      "duration_ms": 347,
+      "engine": "wikibooks",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 3009,
+      "engine": "wikimini",
+      "engine_failures": [
+        {
+          "engine": "wikimini",
+          "reason": "TIMEOUT"
+        }
+      ],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 176,
+      "engine": "wikipedia",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 1,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 382,
+      "engine": "wikiquote",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [
+        "wikiquote"
+      ],
+      "results_count": 5,
+      "status": "PASS",
+      "validated": true
+    },
+    {
+      "duration_ms": 372,
+      "engine": "wikisource",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [
+        "wikisource"
+      ],
+      "results_count": 5,
+      "status": "PASS",
+      "validated": true
+    },
+    {
+      "duration_ms": 380,
+      "engine": "wikispecies",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 412,
+      "engine": "wikiversity",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [
+        "wikiversity"
+      ],
+      "results_count": 5,
+      "status": "PASS",
+      "validated": true
+    },
+    {
+      "duration_ms": 342,
+      "engine": "wikivoyage",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [
+        "wikivoyage"
+      ],
+      "results_count": 1,
+      "status": "PASS",
+      "validated": true
+    },
+    {
+      "duration_ms": 610,
+      "engine": "wolframalpha",
+      "engine_failures": [
+        {
+          "engine": "wolframalpha",
+          "reason": "ACCESS_DENIED"
+        }
+      ],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 5010,
+      "engine": "yacy",
+      "engine_failures": [
+        {
+          "engine": "yacy",
+          "reason": "TIMEOUT"
+        }
+      ],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 465,
+      "engine": "yahoo",
+      "engine_failures": [
+        {
+          "engine": "yahoo",
+          "reason": "OTHER_ERROR"
+        }
+      ],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    },
+    {
+      "duration_ms": 791,
+      "engine": "yandex",
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [
+        "yandex"
+      ],
+      "results_count": 10,
+      "status": "PASS",
+      "validated": true
+    },
+    {
+      "duration_ms": 210,
+      "engine": "yep",
+      "engine_failures": [
+        {
+          "engine": "yep",
+          "reason": "ACCESS_DENIED"
+        }
+      ],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS",
+      "validated": false
+    }
+  ],
+  "schema": 1,
+  "working_engines": [
+    "360search",
+    "bing",
+    "bpb",
+    "ddg definitions",
+    "encyclosearch",
+    "fynd",
+    "openlibrary",
+    "seznam",
+    "wiby",
+    "wikiquote",
+    "wikisource",
+    "wikiversity",
+    "wikivoyage",
+    "yandex"
+  ]
+}
