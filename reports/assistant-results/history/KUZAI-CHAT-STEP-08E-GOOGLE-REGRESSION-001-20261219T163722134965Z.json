@@ -1,0 +1,61 @@
+{
+  "NEXT_ACTION": "ANALYZE_GOOGLE_REGRESSION",
+  "STEP_ID": "KUZAI-CHAT-STEP-08E-GOOGLE-REGRESSION-001",
+  "STEP_STATUS": "PASS",
+  "WORKTREE_BEFORE": "CLEAN",
+  "created_utc": "2026-12-19T16:37:22.134965+00:00",
+  "diagnostics": {
+    "bing_control": {
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [
+        "bing"
+      ],
+      "results_count": 10,
+      "status": "PASS"
+    },
+    "google_config": [
+      {
+        "categories": [
+          "general",
+          "web"
+        ],
+        "enabled": true,
+        "name": "google",
+        "timeout": 3.0
+      }
+    ],
+    "google_direct": {
+      "body_size": 93749,
+      "captcha_detected": false,
+      "consent_detected": false,
+      "http_status": 200,
+      "result_heading_count": 0
+    },
+    "google_search": {
+      "engine_failures": [],
+      "http_status": 200,
+      "infobox_count": 0,
+      "result_engines": [],
+      "results_count": 0,
+      "status": "NO_RESULTS"
+    },
+    "journal": {
+      "captcha_entries": 0,
+      "error_entries": 0,
+      "google_entries": 0,
+      "read_status": 0,
+      "timeout_entries": 0,
+      "xpath_entries": 0
+    },
+    "searxng_version": "2026.4.24+a7ac696b4",
+    "source": {
+      "commit_date_utc": "UNKNOWN",
+      "local_commit": "UNKNOWN",
+      "upstream_head": "UNKNOWN",
+      "working_tree": "UNKNOWN"
+    }
+  },
+  "schema": 1
+}
