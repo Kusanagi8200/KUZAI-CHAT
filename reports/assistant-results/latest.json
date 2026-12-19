@@ -1,117 +1,43 @@
 {
-  "NEXT_ACTION": "REVIEW_APPLICATION_REFERENCES",
-  "STEP_ID": "KUZAI-CHAT-STEP-08I-APPLICATION-AUDIT-001",
+  "NEXT_ACTION": "VALIDATE_HTTP_ENDPOINT",
+  "STEP_ID": "KUZAI-CHAT-STEP-08I-APPLICATION-VALIDATION-001",
   "STEP_STATUS": "PASS",
   "WORKTREE_BEFORE": "CLEAN",
-  "apache_active": true,
   "application_modified": false,
-  "created_utc": "2026-12-19T17:06:18.609575+00:00",
-  "references": [
+  "created_utc": "2026-12-19T17:07:12.193548+00:00",
+  "github_source_match": "PASS",
+  "php_extensions": {
+    "curl": true,
+    "mbstring": true
+  },
+  "php_syntax": "PASS",
+  "results": [
     {
-      "file": "public/api/web-search.php",
-      "keywords": [
-        "8888",
-        "searx"
+      "failures": [],
+      "providers": [
+        "bing",
+        "yandex"
       ],
-      "line": 71
+      "query": "Linux kernel",
+      "valid_results": 19
     },
     {
-      "file": "public/api/web-search.php",
-      "keywords": [
-        "searx"
+      "failures": [],
+      "providers": [
+        "bing",
+        "yandex"
       ],
-      "line": 78
+      "query": "Ubuntu WireGuard",
+      "valid_results": 25
     },
     {
-      "file": "public/api/web-search.php",
-      "keywords": [
-        "searx"
+      "failures": [],
+      "providers": [
+        "bing",
+        "yandex"
       ],
-      "line": 102
-    },
-    {
-      "file": "public/api/web-search.php",
-      "keywords": [
-        "searx"
-      ],
-      "line": 110
-    },
-    {
-      "file": "public/api/web-search.php",
-      "keywords": [
-        "searx"
-      ],
-      "line": 117
-    },
-    {
-      "file": "public/git-rag.php",
-      "keywords": [
-        "google"
-      ],
-      "line": 21
-    },
-    {
-      "file": "public/git-rag.php",
-      "keywords": [
-        "google"
-      ],
-      "line": 23
-    },
-    {
-      "file": "public/index.php",
-      "keywords": [
-        "google"
-      ],
-      "line": 22
-    },
-    {
-      "file": "public/index.php",
-      "keywords": [
-        "google"
-      ],
-      "line": 24
-    },
-    {
-      "file": "public/personality.php",
-      "keywords": [
-        "google"
-      ],
-      "line": 1116
-    },
-    {
-      "file": "public/personality.php",
-      "keywords": [
-        "google"
-      ],
-      "line": 1118
-    },
-    {
-      "file": "public/profiles.php",
-      "keywords": [
-        "google"
-      ],
-      "line": 852
-    },
-    {
-      "file": "public/profiles.php",
-      "keywords": [
-        "google"
-      ],
-      "line": 854
-    },
-    {
-      "file": "public/profiles.php",
-      "keywords": [
-        "google"
-      ],
-      "line": 856
-    },
-    {
-      "file": "public/profiles.php",
-      "keywords": [
-        "google"
-      ],
-      "line": 858
+      "query": "Python documentation",
+      "valid_results": 20
     }
   ],
   "schema": 1

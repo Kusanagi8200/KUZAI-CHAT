@@ -1,0 +1,44 @@
+{
+  "NEXT_ACTION": "VALIDATE_HTTP_ENDPOINT",
+  "STEP_ID": "KUZAI-CHAT-STEP-08I-APPLICATION-VALIDATION-001",
+  "STEP_STATUS": "PASS",
+  "WORKTREE_BEFORE": "CLEAN",
+  "application_modified": false,
+  "created_utc": "2026-12-19T17:07:12.193548+00:00",
+  "github_source_match": "PASS",
+  "php_extensions": {
+    "curl": true,
+    "mbstring": true
+  },
+  "php_syntax": "PASS",
+  "results": [
+    {
+      "failures": [],
+      "providers": [
+        "bing",
+        "yandex"
+      ],
+      "query": "Linux kernel",
+      "valid_results": 19
+    },
+    {
+      "failures": [],
+      "providers": [
+        "bing",
+        "yandex"
+      ],
+      "query": "Ubuntu WireGuard",
+      "valid_results": 25
+    },
+    {
+      "failures": [],
+      "providers": [
+        "bing",
+        "yandex"
+      ],
+      "query": "Python documentation",
+      "valid_results": 20
+    }
+  ],
+  "schema": 1
+}
