@@ -1,0 +1,16 @@
+{
+  "NEXT_ACTION": "CONFIGURE_BING_YANDEX_ONLY",
+  "STEP_ID": "KUZAI-CHAT-STEP-08I-ARCHIVE-TEST-001",
+  "STEP_STATUS": "PASS",
+  "WORKTREE_BEFORE": "CLEAN",
+  "archive_bytes": 61764533,
+  "archive_comparison": "PASS",
+  "archive_directory": "/root/kuzai-chat-backups/SEARXNG-TEST-ARCHIVE-20261219T170207Z",
+  "archive_integrity": "PASS",
+  "created_utc": "2026-12-19T17:02:15.203314+00:00",
+  "production_modified": false,
+  "production_restarted": false,
+  "schema": 1,
+  "sha256_verification": "PASS",
+  "test_installation_retired": true
+}
