@@ -1,18 +1,144 @@
 {
-  "NEXT_ACTION": "RESTART_AND_VALIDATE_PRODUCTION",
-  "STEP_ID": "KUZAI-CHAT-STEP-08I-CONFIGURE-ENGINES-001",
+  "NEXT_ACTION": "VALIDATE_KUZAI_CHAT_INTEGRATION",
+  "STEP_ID": "KUZAI-CHAT-STEP-08I-PRODUCTION-VALIDATION-001",
   "STEP_STATUS": "PASS",
   "WORKTREE_BEFORE": "CLEAN",
-  "backup_directory": "/root/kuzai-chat-backups/SEARXNG-ENGINES-20261219T170255Z",
+  "active_engines": {
+    "bing": true,
+    "yandex": true
+  },
   "backup_sha256": "PASS",
-  "configuration_modified": true,
-  "configuration_validation": "PASS",
-  "configured_engines": [
-    "bing",
-    "yandex"
+  "created_utc": "2026-12-19T17:04:56.056658+00:00",
+  "results": [
+    {
+      "count": 10,
+      "duration_ms": 306,
+      "failures": [],
+      "mode": "bing",
+      "providers": [
+        "bing"
+      ],
+      "query": "Linux kernel"
+    },
+    {
+      "count": 10,
+      "duration_ms": 227,
+      "failures": [],
+      "mode": "bing",
+      "providers": [
+        "bing"
+      ],
+      "query": "Ubuntu WireGuard"
+    },
+    {
+      "count": 10,
+      "duration_ms": 225,
+      "failures": [],
+      "mode": "bing",
+      "providers": [
+        "bing"
+      ],
+      "query": "Python documentation"
+    },
+    {
+      "count": 10,
+      "duration_ms": 903,
+      "failures": [],
+      "mode": "yandex",
+      "providers": [
+        "yandex"
+      ],
+      "query": "Linux kernel"
+    },
+    {
+      "count": 15,
+      "duration_ms": 535,
+      "failures": [],
+      "mode": "yandex",
+      "providers": [
+        "yandex"
+      ],
+      "query": "Ubuntu WireGuard"
+    },
+    {
+      "count": 10,
+      "duration_ms": 614,
+      "failures": [],
+      "mode": "yandex",
+      "providers": [
+        "yandex"
+      ],
+      "query": "Python documentation"
+    },
+    {
+      "count": 20,
+      "duration_ms": 543,
+      "failures": [],
+      "mode": "bing,yandex",
+      "providers": [
+        "bing",
+        "yandex"
+      ],
+      "query": "Linux kernel"
+    },
+    {
+      "count": 25,
+      "duration_ms": 655,
+      "failures": [],
+      "mode": "bing,yandex",
+      "providers": [
+        "bing",
+        "yandex"
+      ],
+      "query": "Ubuntu WireGuard"
+    },
+    {
+      "count": 20,
+      "duration_ms": 638,
+      "failures": [],
+      "mode": "bing,yandex",
+      "providers": [
+        "bing",
+        "yandex"
+      ],
+      "query": "Python documentation"
+    },
+    {
+      "count": 19,
+      "duration_ms": 536,
+      "failures": [],
+      "mode": "default",
+      "providers": [
+        "bing",
+        "yandex"
+      ],
+      "query": "Linux kernel"
+    },
+    {
+      "count": 25,
+      "duration_ms": 640,
+      "failures": [],
+      "mode": "default",
+      "providers": [
+        "bing",
+        "yandex"
+      ],
+      "query": "Ubuntu WireGuard"
+    },
+    {
+      "count": 19,
+      "duration_ms": 612,
+      "failures": [],
+      "mode": "default",
+      "providers": [
+        "bing",
+        "yandex"
+      ],
+      "query": "Python documentation"
+    }
   ],
-  "created_utc": "2026-12-19T17:02:55.471225+00:00",
-  "google_removed": true,
   "schema": 1,
-  "service_restarted": false
+  "service_active": true,
+  "service_restarted": true,
+  "tests_total": 12
 }
