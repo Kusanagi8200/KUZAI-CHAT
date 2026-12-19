@@ -1,0 +1,54 @@
+{
+  "NEXT_ACTION": "REVIEW_ENGINE_CONFIGURATION",
+  "STEP_ID": "KUZAI-CHAT-STEP-08C-SEARXNG-AUDIT-001",
+  "STEP_STATUS": "FAIL",
+  "WORKTREE_BEFORE": "CLEAN",
+  "alternative_search": {
+    "engine_failures": [
+      {
+        "engine": "mwmbl",
+        "reason": "OTHER_ERROR"
+      },
+      {
+        "engine": "searchmysite",
+        "reason": "ACCESS_DENIED"
+      },
+      {
+        "engine": "yep",
+        "reason": "ACCESS_DENIED"
+      }
+    ],
+    "http_status": 200,
+    "infobox_count": 1,
+    "result_engines": [
+      "bing"
+    ],
+    "results_count": 10,
+    "status": "PASS"
+  },
+  "created_utc": "2026-12-19T16:17:40.743322+00:00",
+  "default_search": {
+    "engine_failures": [
+      {
+        "engine": "duckduckgo",
+        "reason": "CAPTCHA"
+      },
+      {
+        "engine": "startpage",
+        "reason": "CAPTCHA"
+      }
+    ],
+    "http_status": 200,
+    "infobox_count": 1,
+    "result_engines": [],
+    "results_count": 0,
+    "status": "NO_RESULTS"
+  },
+  "schema": 1,
+  "searxng_source": {
+    "commit_date_utc": "UNKNOWN",
+    "local_commit": "UNKNOWN",
+    "upstream_head": "UNKNOWN",
+    "working_tree": "UNKNOWN"
+  }
+}
