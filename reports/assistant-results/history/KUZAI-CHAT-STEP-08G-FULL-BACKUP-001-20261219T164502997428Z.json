@@ -1,0 +1,16 @@
+{
+  "NEXT_ACTION": "PREPARE_PARALLEL_INSTALLATION",
+  "STEP_ID": "KUZAI-CHAT-STEP-08G-FULL-BACKUP-001",
+  "STEP_STATUS": "PASS",
+  "WORKTREE_BEFORE": "CLEAN",
+  "archive_comparison": "PASS",
+  "archive_integrity": "PASS",
+  "backup_bytes": 197152985,
+  "backup_directory": "/root/kuzai-chat-backups/SEARXNG-UPGRADE-20261219T164450Z",
+  "configuration_modified": false,
+  "created_utc": "2026-12-19T16:45:02.997428+00:00",
+  "schema": 1,
+  "service_active": "PASS",
+  "service_restarted": false,
+  "sha256_verification": "PASS"
+}
