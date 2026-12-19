@@ -10,9 +10,10 @@
 
 ------------------------------------------------------------------------
 
-**Release version -->** `1.0.0-beta.1` (pre-release, not stable).  
+**Release version -->** `1.0.0-beta.1` — operational beta release.  
 **Header label -->** `A KUZ NETWORK SOLUTION - BETA 1.0.0`.  
-**Version policy -->** The `1.0.0-beta.N` sequence tracks beta releases of KUZAI-CHAT independently of KUZAI.ORG. The first stable release will be `1.0.0` only after functional, security and deployment validation. The year is not part of the release number.
+**Operational status -->** All currently installed application features are functional in the present deployment, as confirmed by the operator.  
+**Version policy -->** KUZAI-CHAT follows its own release numbering independently of KUZAI.ORG. The beta designation reflects the ongoing development cycle, not a known lack of functionality in the installed application. A formal stable release remains subject to release validation. The year is not part of the release number.
 
 #### **`CURRENT DEVELOPMENT STATUS`**
 
