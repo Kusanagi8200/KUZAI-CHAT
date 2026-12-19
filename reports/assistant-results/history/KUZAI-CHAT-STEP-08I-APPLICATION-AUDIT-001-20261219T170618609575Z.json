@@ -1,0 +1,118 @@
+{
+  "NEXT_ACTION": "REVIEW_APPLICATION_REFERENCES",
+  "STEP_ID": "KUZAI-CHAT-STEP-08I-APPLICATION-AUDIT-001",
+  "STEP_STATUS": "PASS",
+  "WORKTREE_BEFORE": "CLEAN",
+  "apache_active": true,
+  "application_modified": false,
+  "created_utc": "2026-12-19T17:06:18.609575+00:00",
+  "references": [
+    {
+      "file": "public/api/web-search.php",
+      "keywords": [
+        "8888",
+        "searx"
+      ],
+      "line": 71
+    },
+    {
+      "file": "public/api/web-search.php",
+      "keywords": [
+        "searx"
+      ],
+      "line": 78
+    },
+    {
+      "file": "public/api/web-search.php",
+      "keywords": [
+        "searx"
+      ],
+      "line": 102
+    },
+    {
+      "file": "public/api/web-search.php",
+      "keywords": [
+        "searx"
+      ],
+      "line": 110
+    },
+    {
+      "file": "public/api/web-search.php",
+      "keywords": [
+        "searx"
+      ],
+      "line": 117
+    },
+    {
+      "file": "public/git-rag.php",
+      "keywords": [
+        "google"
+      ],
+      "line": 21
+    },
+    {
+      "file": "public/git-rag.php",
+      "keywords": [
+        "google"
+      ],
+      "line": 23
+    },
+    {
+      "file": "public/index.php",
+      "keywords": [
+        "google"
+      ],
+      "line": 22
+    },
+    {
+      "file": "public/index.php",
+      "keywords": [
+        "google"
+      ],
+      "line": 24
+    },
+    {
+      "file": "public/personality.php",
+      "keywords": [
+        "google"
+      ],
+      "line": 1116
+    },
+    {
+      "file": "public/personality.php",
+      "keywords": [
+        "google"
+      ],
+      "line": 1118
+    },
+    {
+      "file": "public/profiles.php",
+      "keywords": [
+        "google"
+      ],
+      "line": 852
+    },
+    {
+      "file": "public/profiles.php",
+      "keywords": [
+        "google"
+      ],
+      "line": 854
+    },
+    {
+      "file": "public/profiles.php",
+      "keywords": [
+        "google"
+      ],
+      "line": 856
+    },
+    {
+      "file": "public/profiles.php",
+      "keywords": [
+        "google"
+      ],
+      "line": 858
+    }
+  ],
+  "schema": 1
+}
