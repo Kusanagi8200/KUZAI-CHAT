@@ -14,6 +14,12 @@
 **Header label -->** `A KUZ NETWORK SOLUTION - BETA 1.0.0`.  
 **Version policy -->** The `1.0.0-beta.N` sequence tracks beta releases of KUZAI-CHAT independently of KUZAI.ORG. The first stable release will be `1.0.0` only after functional, security and deployment validation. The year is not part of the release number.
 
+#### **`CURRENT DEVELOPMENT STATUS`**
+
+**STEP 08 — CLOSED / PASS (2026-12-19).** Production web search operational with Bing and Yandex. Project paused; release remains `1.0.0-beta.1`.
+
+[Development history and validation reports](#development-history)
+
 #### **`WHITE PAPER`**
 
 [![STATUS --> 1.0.0-beta.1](https://img.shields.io/badge/STATUS-1.0.0--beta.1-7bf2ff?style=flat-square)](#project-information)
@@ -63,6 +69,7 @@
 - [15. DEPLOYMENT STACK](#deployment)
 - [16. USE CASES](#use-cases)
 - [17. CURRENT LIMITATIONS](#limitations)
+- [DEVELOPMENT HISTORY — STEP 08](#development-history)
 - [18. DEVELOPMENT ROADMAP](#roadmap)
 - [19. CONCLUSION](#conclusion)
 
@@ -539,6 +546,39 @@ KUZAI AI is an evolving beta project. Owning the stack also means owning its val
 - Authentication and hardening depend on the deployment environment.
 - The platform requires active Linux system administration and maintenance.
 - Feature parity with large commercial AI platforms is not guaranteed.
+
+---
+
+<a id="development-history"></a>
+
+#### **`DEVELOPMENT HISTORY — STEP 08`**
+
+**2026-12-19 — Web search reliability, engine selection and production validation**
+
+| Step | Development / validation | Result |
+|---|---|---|
+| 08C | Initial SearXNG audit; default search returned no results | FAIL |
+| 08D | Benchmark of 47 search engines; 14 returned results | PASS |
+| 08E | Google regression diagnostics | PASS |
+| 08F | Upstream Google engine implementation review | PASS |
+| 08G | Production preflight and full SHA-256 verified backup | PASS |
+| 08G | Parallel SearXNG installation and isolated configuration | PASS |
+| 08G | Isolated Google search test; access denied; Bing remained functional | FAIL |
+| 08H | Network and access-denial diagnostics | PASS |
+| 08I | Retire and archive experimental installation | PASS |
+| 08I | Back up configuration and enable Bing and Yandex exclusively | PASS |
+| 08I | Restart and validate production: 12/12 search tests | PASS |
+| 08I | PHP integration audit and syntax validation | PASS |
+| 08I | Apache HTTP preflight | PASS |
+| 08I | Repository/deployment audit: 27/27 identical public files | PASS |
+| 08I | Existing synchronization mechanism audit | PASS |
+| 08 FINAL | Final GOGIT report and operator browser validation | PASS |
+
+**Final operational state:** Original SearXNG version `2026.4.24+a7ac696b4` retained; Bing and Yandex enabled; Google and other engines disabled. Experimental upgrade archived. No application code changes were required for this search configuration.
+
+**Validation limits:** Automated application HTTP validation was not confirmed. Source relevance and entity disambiguation remain improvement areas. Browser-based retrieval and local web indexing are deferred. The project is paused; no next development step has been started.
+
+**Evidence:** [STEP 08 historical reports](https://github.com/Kusanagi8200/KUZAI-CHAT/tree/a29e5ff59b824b1591392a35fdc66147e9a72308/reports/assistant-results/history) · [FINAL GOGIT report](https://github.com/Kusanagi8200/KUZAI-CHAT/blob/a29e5ff59b824b1591392a35fdc66147e9a72308/reports/assistant-results/latest.json) · [Technical installation guide](KUZAI-INSTALL-DEV.md).
 
 ---
 
