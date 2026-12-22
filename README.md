@@ -1,30 +1,29 @@
 #### **`KUZAI - THE LOCAL AI`**
 
+[![GITHUB](https://img.shields.io/badge/GITHUB-555555?style=flat-square&logo=github&logoColor=white)](https://github.com/Kusanagi8200/KUZAI-CHAT)&#8202;![KUZAI-CHAT](https://img.shields.io/badge/KUZAI--CHAT-FFFFFF?style=flat-square)&#8202;![LINUX](https://img.shields.io/badge/LINUX-2EA043?style=flat-square)&#8202;![APACHE2](https://img.shields.io/badge/APACHE2-2EA043?style=flat-square)&#8202;![PHP](https://img.shields.io/badge/PHP-2EA043?style=flat-square)&#8202;![LLAMA.CPP](https://img.shields.io/badge/LLAMA.CPP-2EA043?style=flat-square)&#8202;![SEARXNG](https://img.shields.io/badge/SEARXNG-2EA043?style=flat-square)&#8202;![PIPER TTS](https://img.shields.io/badge/PIPER%20TTS-555555?style=flat-square)&#8202;![1.0.0-beta.1](https://img.shields.io/badge/1.0.0--beta.1-D73A49?style=flat-square)
+[![STATUS --> 1.0.0-beta.1](https://img.shields.io/badge/STATUS-1.0.0--beta.1-7bf2ff?style=flat-square)](#project-information)
+[![DEPLOYMENT --> LOCAL, SELF-HOSTED, MODULAR](https://img.shields.io/badge/DEPLOYMENT-LOCAL%20%7C%20SELF--HOSTED%20%7C%20MODULAR-8fc4ff?style=flat-square)](#project-information)
+[![RUNTIME --> LLAMA.CPP](https://img.shields.io/badge/RUNTIME-LLAMA.CPP-c19cff?style=flat-square)](#deployment)
+[![PLATFORM --> LINUX](https://img.shields.io/badge/PLATFORM-LINUX-fbfdff?style=flat-square&logo=linux&logoColor=000000)](#deployment)
+
 #### **`COMPLETE INSTALLATION OF A LOCAL, AUTONOMOUS, AND EXTENSIBLE AI ASSISTANT.`**
 
-[![GITHUB](https://img.shields.io/badge/GITHUB-555555?style=flat-square&logo=github&logoColor=white)](https://github.com/Kusanagi8200/KUZAI-CHAT)&#8202;![KUZAI-CHAT](https://img.shields.io/badge/KUZAI--CHAT-FFFFFF?style=flat-square)&#8202;![LINUX](https://img.shields.io/badge/LINUX-2EA043?style=flat-square)&#8202;![APACHE2](https://img.shields.io/badge/APACHE2-2EA043?style=flat-square)&#8202;![PHP](https://img.shields.io/badge/PHP-2EA043?style=flat-square)&#8202;![LLAMA.CPP](https://img.shields.io/badge/LLAMA.CPP-2EA043?style=flat-square)&#8202;![SEARXNG](https://img.shields.io/badge/SEARXNG-2EA043?style=flat-square)&#8202;![PIPER TTS](https://img.shields.io/badge/PIPER%20TTS-555555?style=flat-square)&#8202;![1.0.0-beta.1](https://img.shields.io/badge/1.0.0--beta.1-D73A49?style=flat-square)
 
-------------------------------------------------------------------------
 
 ![KUZAI LLM3](https://github.com/Kusanagi8200/Kusanagi8200/blob/main/KUZAI-LLM3.png)
 
-------------------------------------------------------------------------
 
 **Release version -->** `1.0.0-beta.1`  
 **Header label -->** `A KUZ NETWORK SOLUTION - BETA 1.0.0`.
 
 #### **`CURRENT DEVELOPMENT STATUS`**
 
-**STEP 08 — CLOSED / PASS (2026-12-19).** Production web search operational with Bing and Yandex. Project paused; release remains `1.0.0-beta.1`.
+**STEP 08 - CLOSED / PASS (2026-12-19).** Production web search operational with Bing and Yandex. Project paused; release remains `1.0.0-beta.1`. The Qwen3-8B reference is the committed application configuration, not a fresh FHC2 runtime observation. The separate KUZAI-AGENTS runtime baseline does not justify changing this application configuration without local verification.
 
 [Development history and validation reports](#development-history)
 
 #### **`WHITE PAPER`**
 
-[![STATUS --> 1.0.0-beta.1](https://img.shields.io/badge/STATUS-1.0.0--beta.1-7bf2ff?style=flat-square)](#project-information)
-[![DEPLOYMENT --> LOCAL, SELF-HOSTED, MODULAR](https://img.shields.io/badge/DEPLOYMENT-LOCAL%20%7C%20SELF--HOSTED%20%7C%20MODULAR-8fc4ff?style=flat-square)](#project-information)
-[![RUNTIME --> LLAMA.CPP](https://img.shields.io/badge/RUNTIME-LLAMA.CPP-c19cff?style=flat-square)](#deployment)
-[![PLATFORM --> LINUX](https://img.shields.io/badge/PLATFORM-LINUX-fbfdff?style=flat-square&logo=linux&logoColor=000000)](#deployment)
 
 > #### **`LOCAL AI IS NOT JUST ABOUT RUNNING A MODEL. IT IS ABOUT OWNING THE FULL STACK.`**
 
@@ -68,7 +67,7 @@
 - [15. DEPLOYMENT STACK](#deployment)
 - [16. USE CASES](#use-cases)
 - [17. CURRENT LIMITATIONS](#limitations)
-- [DEVELOPMENT HISTORY — STEP 08](#development-history)
+- [DEVELOPMENT HISTORY - STEP 08](#development-history)
 - [18. DEVELOPMENT ROADMAP](#roadmap)
 - [19. CONCLUSION](#conclusion)
 
@@ -245,7 +244,7 @@ WEB ON automatically performs web search before final generation, displays the s
 
 Search traffic may reach external search engines, but final answer generation remains local.
 
-**VALIDATED WEB SEARCH CONFIGURATION — 2026-12-19**
+**VALIDATED WEB SEARCH CONFIGURATION - 2026-12-19**
 
 - Production SearXNG version: `2026.4.24+a7ac696b4`.
 - Active search engines: Bing and Yandex only.
@@ -550,9 +549,9 @@ KUZAI AI is an evolving beta project. Owning the stack also means owning its val
 
 <a id="development-history"></a>
 
-#### **`DEVELOPMENT HISTORY — STEP 08`**
+#### **`DEVELOPMENT HISTORY - STEP 08`**
 
-**2026-12-19 — Web search reliability, engine selection and production validation**
+**2026-12-19 - Web search reliability, engine selection and production validation**
 
 | Step | Development / validation | Result |
 |---|---|---|
@@ -629,13 +628,17 @@ The objective is not to freeze every component. The objective is to ensure that 
 
 #### **`THE KUZ NETWORK MAINTENANCE`**
 
-The ChatGPT operator command `MAJ-THEKUZNETWORK` performs a coordinated review of the five canonical repositories -->
+The ChatGPT operator command `MAJ-THEKUZNETWORK` coordinates review of all nine canonical repositories -->
 
-- [Mini-Kuzai_YOUTUBE](https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE)
 - [Mini-Kuzai](https://github.com/Kusanagi8200/Mini-Kuzai)
+- [Mini-Kuzai_YOUTUBE](https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE)
 - [KUZAI.ORG-VS2](https://github.com/Kusanagi8200/KUZAI.ORG-VS2)
 - [KUZ-DIN](https://github.com/Kusanagi8200/KUZ-DIN)
 - [KUZAI-CHAT](https://github.com/Kusanagi8200/KUZAI-CHAT)
+- [KUZAI-AGENTS](https://github.com/Kusanagi8200/KUZAI-AGENTS)
+- [KUZAI-MONITOR](https://github.com/Kusanagi8200/KUZAI-MONITOR)
+- [KUZAI-TRAIN](https://github.com/Kusanagi8200/KUZAI-TRAIN)
+- [Kusanagi8200](https://github.com/Kusanagi8200/Kusanagi8200)
 
 Each invocation audits current code/configuration dependencies, README files, current documentation and cross-project links. Repositories with no verified change are reported as `NO CHANGE`; frozen historical evidence is not rewritten.
 
