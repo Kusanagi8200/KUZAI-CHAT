@@ -1,0 +1,7 @@
+{
+    "id": "delete-personality-list-test",
+    "label": "Delete Personality List Test",
+    "description": "Temporary profile used to validate personality.php delete list.",
+    "locked": false,
+    "updated_at": "2026-05-25T11:43:18+00:00"
+}
