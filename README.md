@@ -18,7 +18,7 @@
 
 #### **`CURRENT DEVELOPMENT STATUS`**
 
-**STEP 08 - CLOSED / PASS (2026-12-19).** Production web search operational with Bing and Yandex. Project paused; release remains `1.0.0-beta.1`. The Qwen3-8B reference is the committed application configuration, not a fresh FHC2 runtime observation. The separate KUZAI-AGENTS runtime baseline does not justify changing this application configuration without local verification.
+**STEP 08 - CLOSED / PASS (2026-12-19).** Production web search operational with Bing and Yandex. Project paused; release remains `1.0.0-beta.1`. The Qwen3-8B reference is the committed application configuration, not a fresh FHC2 runtime observation. On 2026-12-23, the FHC2 llama.cpp API at port 8080 reported `qwen3.5-9b-q4km` (8,953,803,264 parameters). This confirms the served model, not the application configuration or end-to-end chat routing. No application configuration was changed.
 
 [Development history and validation reports](#development-history)
 
