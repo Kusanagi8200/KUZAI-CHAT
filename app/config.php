@@ -15,7 +15,7 @@ return [
         'api_base' => 'http://127.0.0.1:8080',
         'chat_endpoint' => 'http://127.0.0.1:8080/v1/chat/completions',
         'models_endpoint' => 'http://127.0.0.1:8080/v1/models',
-        'model' => 'qwen3-8b-q5km',
+        'model' => 'qwen3.5-9b-q4km',
 
         'temperature' => 0.4,
         'top_p' => 0.9,
