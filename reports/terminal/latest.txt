@@ -1,48 +1,13 @@
 GOGIT_LITE=1
-TIMESTAMP_UTC=2026-12-24T17:58:11Z
-SOURCE_COMMIT=1165f7f6ce8748034a61f78b4ed621b0266e01ca
+TIMESTAMP_UTC=2026-12-24T17:59:09Z
+SOURCE_COMMIT=ea4fc09d3258118ee1e1a784a7b3a5f29cb4e3a4
 
 
 
 ##### SECTION RESULTS FOR ASSISTANT ######
-STEP_ID=KUZAI-CHAT-09A-03-MODEL-CONSISTENCY
-=== GIT ===
-## main...origin/main
-1165f7f6ce8748034a61f78b4ed621b0266e01ca
-=== CONFIGURATION VERSIONNEE ===
-15:        'api_base' => 'http://127.0.0.1:8080',
-16:        'chat_endpoint' => 'http://127.0.0.1:8080/v1/chat/completions',
-17:        'models_endpoint' => 'http://127.0.0.1:8080/v1/models',
-18:        'model' => 'qwen3-8b-q5km',
-=== CONFIGURATION LOCALE ===
-15:        'api_base' => 'http://127.0.0.1:8080',
-16:        'chat_endpoint' => 'http://127.0.0.1:8080/v1/chat/completions',
-17:        'models_endpoint' => 'http://127.0.0.1:8080/v1/models',
-18:        'model' => 'qwen3-8b-q5km',
-=== APACHE DOCUMENT ROOTS ===
-6:    DocumentRoot /var/www/html/KUZCHAT-LLM-DUO/public
-=== CONFIGURATIONS DEPLOYEES ===
-CONFIG_PATH=/var/www/KUZAI-CHAT/app/config.php
-15:        'api_base' => 'http://127.0.0.1:8080',
-16:        'chat_endpoint' => 'http://127.0.0.1:8080/v1/chat/completions',
-17:        'models_endpoint' => 'http://127.0.0.1:8080/v1/models',
-18:        'model' => 'qwen3-8b-q5km',
-CONFIG_PATH=/var/www/html/KUZCHAT-LLM-DUO/app/config.php
-16:            'api_base' => 'http://10.141.52.19:8080',
-17:            'chat_endpoint' => 'http://10.141.52.19:8080/v1/chat/completions',
-18:            'models_endpoint' => 'http://10.141.52.19:8080/v1/models',
-26:            'api_base' => 'http://10.141.52.126:8080',
-27:            'chat_endpoint' => 'http://10.141.52.126:8080/v1/chat/completions',
-28:            'models_endpoint' => 'http://10.141.52.126:8080/v1/models',
-=== SERVICE LLM ===
-MainPID=1057
-ActiveState=active
-SubState=running
-=== MODELE ACTIF ===
-SERVED_MODEL=qwen3.5-9b-q4km
-CONFIG_MODIFIED=0
-SERVICE_RESTARTED=0
-TRAINING_STARTED=0
-V87_STARTED=0
-STEP_STATUS=PASS
-NEXT_ACTION=REVIEW_MODEL_CONSISTENCY
+STEP_ID=KUZAI-CHAT-09A-04-RUNTIME-ROUTING
+=== CONFIGURATION MODELES ===
+=== SELECTION MODELE PHP ===
+=== SELECTION MODELE JAVASCRIPT ===
+=== VALIDATION PHP ===
+No syntax errors detected in /var/www/html/KUZCHAT-LLM-DUO/app/config.php
