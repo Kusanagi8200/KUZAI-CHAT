@@ -1,5 +1,9 @@
 #### **`KUZAI - THE LOCAL AI`**
 
+<!-- KUZAI-INFERENCE-ARCHITECTURE -->
+**Shared inference architecture:** [Extensa / Qwen4 integration decision](INFERENCE-ARCHITECTURE.md).
+
+
 [![GITHUB](https://img.shields.io/badge/GITHUB-555555?style=flat-square&logo=github&logoColor=white)](https://github.com/Kusanagi8200/KUZAI-CHAT)&#8202;![KUZAI-CHAT](https://img.shields.io/badge/KUZAI--CHAT-FFFFFF?style=flat-square)&#8202;![LINUX](https://img.shields.io/badge/LINUX-2EA043?style=flat-square)&#8202;![APACHE2](https://img.shields.io/badge/APACHE2-2EA043?style=flat-square)&#8202;![PHP](https://img.shields.io/badge/PHP-2EA043?style=flat-square)&#8202;![LLAMA.CPP](https://img.shields.io/badge/LLAMA.CPP-2EA043?style=flat-square)&#8202;![SEARXNG](https://img.shields.io/badge/SEARXNG-2EA043?style=flat-square)&#8202;![PIPER TTS](https://img.shields.io/badge/PIPER%20TTS-555555?style=flat-square)&#8202;![1.0.0-beta.1](https://img.shields.io/badge/1.0.0--beta.1-D73A49?style=flat-square)
 [![STATUS --> 1.0.0-beta.1](https://img.shields.io/badge/STATUS-1.0.0--beta.1-7bf2ff?style=flat-square)](#project-information)
 [![DEPLOYMENT --> LOCAL, SELF-HOSTED, MODULAR](https://img.shields.io/badge/DEPLOYMENT-LOCAL%20%7C%20SELF--HOSTED%20%7C%20MODULAR-8fc4ff?style=flat-square)](#project-information)
