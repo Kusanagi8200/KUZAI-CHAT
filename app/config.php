@@ -12,10 +12,10 @@ return [
     ],
 
     'llm' => [
-        'api_base' => 'http://127.0.0.1:8080',
-        'chat_endpoint' => 'http://127.0.0.1:8080/v1/chat/completions',
-        'models_endpoint' => 'http://127.0.0.1:8080/v1/models',
-        'model' => 'qwen3.5-9b-q4km',
+        'api_base' => 'http://127.0.0.1:8087',
+        'chat_endpoint' => 'http://127.0.0.1:8087/v1/chat/completions',
+        'models_endpoint' => 'http://127.0.0.1:8087/v1/models',
+        'model' => 'qwen4-35b-a3b',
 
         'temperature' => 0.4,
         'top_p' => 0.9,
@@ -26,7 +26,7 @@ return [
 
         'no_think' => true,
 
-        'system_prompt' => 'You are KUZAI, a local technical assistant running on a private llama.cpp server. Reply in clear plain text. Be precise, practical, and concise. Do not reveal hidden reasoning. Do not output reasoning_content. Do not use markdown tables unless requested. Do not answer with ellipsis only.',
+        'system_prompt' => 'You are KUZAI, a local technical assistant running on a private Extensa inference server. Reply in clear plain text. Be precise, practical, and concise. Do not reveal hidden reasoning. Do not output reasoning_content. Do not use markdown tables unless requested. Do not answer with ellipsis only.',
     ],
 
     'limits' => [

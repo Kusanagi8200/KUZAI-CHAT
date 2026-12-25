@@ -17,7 +17,7 @@ $model = htmlspecialchars($config['llm']['model'], ENT_QUOTES, 'UTF-8');
     <title><?= $appName ?> - <?= $brandLine ?></title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="application-name" content="<?= $appName ?>">
-    <link rel="stylesheet" href="assets/css/style.css?v=git-rag-page-20260823-110451">
+    <link rel="stylesheet" href="assets/css/style.css?v=extensa-centered-20261225T193141Z">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -61,6 +61,14 @@ $model = htmlspecialchars($config['llm']['model'], ENT_QUOTES, 'UTF-8');
                         <p class="section-kicker">MEMORIES SYSTEM UP</p>
                         <h2>/Start a new process/</h2>
                     </div>
+<div id="kuzaiGenerationMeter"
+     class="kuzai-generation-meter"
+     aria-label="Generation throughput">
+    <span class="kuzai-meter-label">LIVE</span>
+    <strong id="kuzaiGenerationRate">0 tok/s</strong>
+    <span id="kuzaiGenerationDetail">IDLE</span>
+</div>
+
                     <div class="chat-actions">
                         <div class="git-rag-toolbar" id="gitRagToolbar">
                             <button type="button" class="btn btn-secondary git-rag-main-btn" id="gitRagBtn" title="Select GIT-RAG repository">GIT-RAG / SELECT A REPO</button>
@@ -117,7 +125,7 @@ $model = htmlspecialchars($config['llm']['model'], ENT_QUOTES, 'UTF-8');
             <aside class="side-panel">
                 <div class="side-card">
                     <p class="section-kicker">BACKEND</p>
-                    <h3>llama.cpp</h3>
+                    <h3>Extensa / Qwen4</h3>
                     <div class="kv">
                         <span>Endpoint</span>
                         <strong>/v1/chat/completions</strong>
@@ -175,6 +183,6 @@ $model = htmlspecialchars($config['llm']['model'], ENT_QUOTES, 'UTF-8');
         </footer>
     </div>
 
-    <script src="assets/js/app.js?v=git-rag-page-20260823-110451"></script>
+    <script src="assets/js/app.js?v=extensa-meter-20261225T192117Z"></script>
 </body>
 </html>

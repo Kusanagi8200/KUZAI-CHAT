@@ -572,7 +572,145 @@ function renderWebResults() {
     }
 }
 
+
+/* KUZAI_GENERATION_METER_BEGIN */
+const kuzaiGenerationMeter = (() => {
+    let timer = null;
+    let active = false;
+    let epoch = 0;
+    let previous = null;
+    let pending = false;
+    let finalStats = null;
+
+    function display(rate, detail) {
+        const rateNode =
+            document.getElementById('kuzaiGenerationRate');
+        const detailNode =
+            document.getElementById('kuzaiGenerationDetail');
+
+        if (rateNode) rateNode.textContent = rate;
+        if (detailNode) detailNode.textContent = detail;
+    }
+
+    async function poll() {
+        if (!active || pending) return;
+
+        const currentEpoch = epoch;
+        pending = true;
+
+        const controller = new AbortController();
+        const timeout = setTimeout(
+            () => controller.abort(), 1600
+        );
+
+        try {
+            const response = await fetch(
+                'api/generation-metrics.php',
+                {
+                    cache: 'no-store',
+                    signal: controller.signal
+                }
+            );
+
+            if (!response.ok) throw new Error('Metrics unavailable');
+
+            const data = await response.json();
+
+            if (!active || currentEpoch !== epoch) return;
+
+            if (!data.ok ||
+                !Number.isFinite(data.tokens_processed) ||
+                !Number.isFinite(data.timestamp)) {
+                throw new Error('Invalid metrics');
+            }
+
+            if (previous) {
+                const dt = data.timestamp - previous.timestamp;
+                const count =
+                    data.tokens_processed - previous.tokens_processed;
+
+                if (dt > 0 && dt <= 5 && count >= 0) {
+                    display(
+                        (count / dt).toFixed(1) + ' tok/s',
+                        'LIVE / GLOBAL ENGINE'
+                    );
+                } else {
+                    display('-- tok/s', 'SAMPLING');
+                }
+            }
+
+            previous = data;
+
+        } catch (_) {
+            if (active && currentEpoch === epoch) {
+                previous = null;
+                display('-- tok/s', 'METRICS UNAVAILABLE');
+            }
+        } finally {
+            clearTimeout(timeout);
+            pending = false;
+        }
+    }
+
+    return {
+        start() {
+            if (timer !== null) clearInterval(timer);
+
+            epoch++;
+            active = true;
+            previous = null;
+            finalStats = null;
+
+            display('-- tok/s', 'WAITING / SAMPLING');
+
+            poll();
+            timer = setInterval(poll, 500);
+        },
+
+        complete(data) {
+            if (!active) return;
+
+            const tokens = data?.usage?.completion_tokens;
+            const speed = data?.completion_tokens_per_second;
+
+            if (Number.isInteger(tokens) && tokens >= 0 &&
+                Number.isFinite(speed) && speed >= 0) {
+                finalStats = {
+                    tokens: tokens,
+                    speed: speed
+                };
+            }
+        },
+
+        stop() {
+            active = false;
+            epoch++;
+
+            if (timer !== null) clearInterval(timer);
+
+            timer = null;
+            previous = null;
+
+            if (finalStats) {
+                display(
+                    finalStats.speed.toFixed(1) + ' tok/s',
+                    'AVG / ' + finalStats.tokens + ' TOKENS'
+                );
+            } else {
+                display('-- tok/s', 'STOPPED / NO FINAL USAGE');
+            }
+        }
+    };
+})();
+/* KUZAI_GENERATION_METER_END */
+
 function setBusy(state) {
+    if (state) {
+        kuzaiGenerationMeter.start();
+    } else {
+        kuzaiGenerationMeter.stop();
+    }
+
     busy = state;
 
     sendBtn.disabled = state || uploading || searching;
@@ -639,6 +777,7 @@ async function checkServer() {
     try {
         const response = await fetch('api/status.php', {
             method: 'GET',
+            cache: 'no-store',
             headers: {
                 'Accept': 'application/json',
             },
@@ -650,7 +789,7 @@ async function checkServer() {
             setServerState(true, 'ONLINE');
 
             if (data.llm && typeof data.llm.active_model === 'string' && data.llm.active_model !== '') {
-                modelName.textContent = data.llm.active_model;
+                if (modelName) modelName.textContent = data.llm.active_model;
             }
 
             return;
@@ -742,6 +881,7 @@ async function sendMessage(message, signal) {
     });
 
     const data = await response.json();
+    kuzaiGenerationMeter.complete(data);
 
     if (!response.ok || !data.ok) {
         const error = data && data.error ? data.error : 'API error';

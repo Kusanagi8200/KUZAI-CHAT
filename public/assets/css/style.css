@@ -7527,3 +7527,480 @@ html body.profiles-page-body .profiles-bottom-nav,
 html body.profiles-page-body .site-footer {
   max-width: 100% !important;
 }
+
+
+/* KUZAI_GENERATION_METER_BEGIN */
+.kuzai-generation-meter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    min-width: 135px;
+    padding: 4px 12px;
+    font-family: Anta, sans-serif;
+    text-align: center;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+.kuzai-meter-label,
+#kuzaiGenerationDetail {
+    font-size: 10px;
+    letter-spacing: .04em;
+}
+
+#kuzaiGenerationRate {
+    color: #00e5ff;
+    font-size: 19px;
+    font-weight: normal;
+    line-height: 1.25;
+}
+
+@media (max-width: 1000px) {
+    .chat-header {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .chat-header > * {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .kuzai-generation-meter {
+        min-width: 110px;
+        padding: 4px 6px;
+    }
+}
+
+@media (max-width: 600px) {
+    .kuzai-generation-meter {
+        flex: 1 1 100%;
+    }
+}
+/* KUZAI_GENERATION_METER_END */
+
+
+/* KUZAI_GENERATION_LAYOUT_V2_BEGIN */
+
+html body .app-shell .chat-panel .chat-header {
+    display: grid !important;
+    grid-template-columns:
+        minmax(0, 1fr) auto minmax(0, 1.5fr) !important;
+    grid-template-rows: auto !important;
+    align-items: center !important;
+    column-gap: 16px !important;
+    row-gap: 0 !important;
+    min-height: 58px !important;
+}
+
+html body .app-shell .chat-panel .chat-header > div:first-child {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    align-self: center !important;
+}
+
+html body .app-shell .chat-panel .chat-header > .chat-actions {
+    grid-column: 3 !important;
+    grid-row: 1 !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    align-self: center !important;
+    min-width: 0 !important;
+    gap: 8px !important;
+}
+
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter,
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter,
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    justify-self: center !important;
+    align-self: center !important;
+    position: relative !important;
+    min-width: 130px !important;
+    padding: 3px 8px !important;
+    background: #000000 !important;
+    color: #ffffff !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: none !important;
+    transform: none !important;
+    filter: none !important;
+    transition: none !important;
+    animation: none !important;
+    box-shadow: none !important;
+    text-align: center !important;
+}
+
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter *,
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter *,
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter * {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background: transparent !important;
+    color: #ffffff !important;
+    filter: none !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+    text-shadow: none !important;
+    pointer-events: none !important;
+    -webkit-text-fill-color: currentColor !important;
+}
+
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter #kuzaiGenerationRate,
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter #kuzaiGenerationRate,
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter #kuzaiGenerationRate {
+    color: #00e5ff !important;
+    font-size: 19px !important;
+    font-weight: normal !important;
+    line-height: 1.25 !important;
+}
+
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter::before,
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter::after,
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter *::before,
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter *::after {
+    content: none !important;
+    display: none !important;
+}
+
+@media (max-width: 900px) {
+    html body .app-shell .chat-panel .chat-header {
+        grid-template-columns: minmax(0, 1fr) auto !important;
+        grid-template-rows: auto auto !important;
+        row-gap: 10px !important;
+    }
+
+    html body .app-shell .chat-panel .chat-header > .chat-actions {
+        grid-column: 1 / -1 !important;
+        grid-row: 2 !important;
+        justify-content: center !important;
+    }
+}
+
+@media (max-width: 480px) {
+    html body .app-shell .chat-panel .chat-header {
+        column-gap: 6px !important;
+    }
+
+    html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter {
+        min-width: 100px !important;
+        padding: 2px 4px !important;
+    }
+}
+
+/* KUZAI_GENERATION_LAYOUT_V2_END */
+
+
+/* KUZAI_GENERATION_LAYOUT_V3_BEGIN */
+
+html body .app-shell .chat-panel .chat-header {
+    grid-template-columns:
+        minmax(0, 1fr) auto auto !important;
+    column-gap: 18px !important;
+}
+
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter,
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter,
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter {
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    min-width: 0 !important;
+    padding: 0 6px !important;
+    white-space: nowrap !important;
+}
+
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter .kuzai-meter-label,
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter #kuzaiGenerationDetail {
+    font-size: 10px !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+}
+
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter #kuzaiGenerationRate {
+    font-size: 15px !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+}
+
+@media (max-width: 1100px) {
+    html body .app-shell .chat-panel .chat-header {
+        grid-template-columns: minmax(0, 1fr) auto !important;
+        grid-template-rows: auto auto !important;
+        row-gap: 10px !important;
+    }
+
+    html body .app-shell .chat-panel .chat-header > .chat-actions {
+        grid-column: 1 / -1 !important;
+        grid-row: 2 !important;
+        justify-content: center !important;
+    }
+}
+
+@media (max-width: 600px) {
+    html body .app-shell .chat-panel .chat-header {
+        grid-template-columns: minmax(0, 1fr) !important;
+        grid-template-rows: auto auto auto !important;
+    }
+
+    html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter {
+        grid-column: 1 !important;
+        grid-row: 2 !important;
+        flex-wrap: wrap !important;
+        white-space: normal !important;
+    }
+
+    html body .app-shell .chat-panel .chat-header > .chat-actions {
+        grid-column: 1 !important;
+        grid-row: 3 !important;
+    }
+}
+
+/* KUZAI_GENERATION_LAYOUT_V3_END */
+
+/* KUZAI_GENERATION_STATIC_V4_BEGIN */
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter,
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter:hover,
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter:focus,
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter,
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter:hover,
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter:focus,
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter,
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter:hover,
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter:focus {
+
+    font-family: Anta, sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+    font-variant-numeric: tabular-nums !important;
+    line-height: 1.2 !important;
+    letter-spacing: 0 !important;
+    word-spacing: 0 !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    text-decoration: none !important;
+    text-shadow: none !important;
+    text-transform: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    scale: 1 !important;
+    filter: none !important;
+    animation: none !important;
+    transition: none !important;
+    pointer-events: none !important;
+}
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter .kuzai-meter-label,
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter .kuzai-meter-label:hover,
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter .kuzai-meter-label:focus,
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter .kuzai-meter-label,
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter .kuzai-meter-label:hover,
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter .kuzai-meter-label:focus,
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter .kuzai-meter-label,
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter .kuzai-meter-label:hover,
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter .kuzai-meter-label:focus {
+
+    font-family: Anta, sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+    font-variant-numeric: tabular-nums !important;
+    line-height: 1.2 !important;
+    letter-spacing: 0 !important;
+    word-spacing: 0 !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    text-decoration: none !important;
+    text-shadow: none !important;
+    text-transform: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    scale: 1 !important;
+    filter: none !important;
+    animation: none !important;
+    transition: none !important;
+    pointer-events: none !important;
+}
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter #kuzaiGenerationRate,
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter #kuzaiGenerationRate:hover,
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter #kuzaiGenerationRate:focus,
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter #kuzaiGenerationRate,
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter #kuzaiGenerationRate:hover,
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter #kuzaiGenerationRate:focus,
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter #kuzaiGenerationRate,
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter #kuzaiGenerationRate:hover,
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter #kuzaiGenerationRate:focus {
+
+    font-family: Anta, sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+    font-variant-numeric: tabular-nums !important;
+    line-height: 1.2 !important;
+    letter-spacing: 0 !important;
+    word-spacing: 0 !important;
+    color: #00e5ff !important;
+    -webkit-text-fill-color: #00e5ff !important;
+    text-decoration: none !important;
+    text-shadow: none !important;
+    text-transform: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    scale: 1 !important;
+    filter: none !important;
+    animation: none !important;
+    transition: none !important;
+    pointer-events: none !important;
+}
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter #kuzaiGenerationDetail,
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter #kuzaiGenerationDetail:hover,
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter #kuzaiGenerationDetail:focus,
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter #kuzaiGenerationDetail,
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter #kuzaiGenerationDetail:hover,
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter #kuzaiGenerationDetail:focus,
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter #kuzaiGenerationDetail,
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter #kuzaiGenerationDetail:hover,
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter #kuzaiGenerationDetail:focus {
+
+    font-family: Anta, sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+    font-variant-numeric: tabular-nums !important;
+    line-height: 1.2 !important;
+    letter-spacing: 0 !important;
+    word-spacing: 0 !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    text-decoration: none !important;
+    text-shadow: none !important;
+    text-transform: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    scale: 1 !important;
+    filter: none !important;
+    animation: none !important;
+    transition: none !important;
+    pointer-events: none !important;
+}
+
+/* KUZAI_GENERATION_STATIC_V4_END */
+
+
+/* KUZAI_GENERATION_CENTERED_V5_BEGIN */
+
+@media (min-width: 1101px) {
+    html body .app-shell .chat-panel .chat-header {
+        grid-template-columns:
+            auto minmax(0, 1fr) auto !important;
+        align-items: center !important;
+        column-gap: 16px !important;
+    }
+}
+
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter,
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter,
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter {
+    justify-self: center !important;
+    align-self: center !important;
+    width: max-content !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    padding: 1px 10px !important;
+    margin: 0 !important;
+    gap: 8px !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+}
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter .kuzai-meter-label,
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter #kuzaiGenerationRate,
+html body .app-shell .chat-panel .chat-header #kuzaiGenerationMeter #kuzaiGenerationDetail {
+    font-family: Anta, sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.2 !important;
+    letter-spacing: 0 !important;
+    font-variant-numeric: tabular-nums !important;
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+    background: transparent !important;
+    text-shadow: none !important;
+    text-decoration: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    scale: 1 !important;
+    filter: none !important;
+    transition: none !important;
+    animation: none !important;
+}
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter .kuzai-meter-label,
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter #kuzaiGenerationRate,
+html body .app-shell .chat-panel .chat-header:hover #kuzaiGenerationMeter #kuzaiGenerationDetail {
+    font-family: Anta, sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.2 !important;
+    letter-spacing: 0 !important;
+    font-variant-numeric: tabular-nums !important;
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+    background: transparent !important;
+    text-shadow: none !important;
+    text-decoration: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    scale: 1 !important;
+    filter: none !important;
+    transition: none !important;
+    animation: none !important;
+}
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter .kuzai-meter-label,
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter #kuzaiGenerationRate,
+html body .app-shell .chat-panel .chat-header:focus-within #kuzaiGenerationMeter #kuzaiGenerationDetail {
+    font-family: Anta, sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.2 !important;
+    letter-spacing: 0 !important;
+    font-variant-numeric: tabular-nums !important;
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+    background: transparent !important;
+    text-shadow: none !important;
+    text-decoration: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    scale: 1 !important;
+    filter: none !important;
+    transition: none !important;
+    animation: none !important;
+}
+
+/* KUZAI_GENERATION_CENTERED_V5_END */

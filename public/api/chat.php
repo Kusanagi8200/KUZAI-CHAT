@@ -691,9 +691,7 @@ if ($webContext !== '') {
         . $userMessage;
 }
 
-if ((bool) $config['llm']['no_think']) {
-    $userMessage = "/no_think\n" . $userMessage;
-}
+// Extensa reasoning is controlled by the request payload.
 
 /* KUZAI_CUSTOM_LLM_PROFILE_SYSTEM_PROMPT_BEGIN */
 $systemPrompt = (string) $config['llm']['system_prompt'];
@@ -702,6 +700,29 @@ if ($personalityProfilePrompt !== '') {
     $systemPrompt = rtrim($systemPrompt) . "\n\n" . $personalityProfilePrompt;
 }
 /* KUZAI_CUSTOM_LLM_PROFILE_SYSTEM_PROMPT_END */
+
+/* KUZAI_RUNTIME_SPECIFICATIONS_BEGIN */
+$systemPrompt .= "\n\n" . <<<'KUZAI_RUNTIME_SPECIFICATIONS'
+Verified deployment configuration:
+Application: KUZAI-CHAT, THE KUZ NETWORK.
+Model: Qwen4-35B-A3B, mixture-of-experts, NVFP4.
+Inference engine: Extensa v0.8.2.
+Speculative decoding: DFlash2.
+KV cache quantization: INT8.
+Configured context capacity: 16384 tokens.
+Experimental context qualification: 131072 tokens,
+not enabled in the current production configuration.
+CPU: Intel Core i9-13900H.
+RAM: 32 GB nominal.
+GPU: NVIDIA GeForce RTX 5060 Laptop GPU, 8 GB VRAM.
+API: local OpenAI-compatible inference.
+These are deployment facts, not live resource measurements.
+Do not invent live GPU, memory or throughput statistics.
+Do not confuse context capacity with output token limits.
+Report these facts when asked about your configuration.
+KUZAI_RUNTIME_SPECIFICATIONS;
+/* KUZAI_RUNTIME_SPECIFICATIONS_END */
+
 
 $messages = [
     [
@@ -750,6 +771,10 @@ $payload = [
     'max_tokens' => (int) $config['llm']['max_tokens'],
 ];
 
+if ((bool) $config['llm']['no_think']) {
+    $payload['reasoning_effort'] = 'none';
+}
+
 $ch = curl_init((string) $config['llm']['chat_endpoint']);
 
 if ($ch === false) {
@@ -768,7 +793,9 @@ curl_setopt_array($ch, [
     CURLOPT_TIMEOUT => (int) $config['llm']['timeout'],
 ]);
 
+$inferenceStarted = hrtime(true);
 $responseBody = curl_exec($ch);
+$inferenceSeconds = (hrtime(true) - $inferenceStarted) / 1e9;
 $curlError = curl_error($ch);
 $httpCode = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
 curl_close($ch);
@@ -840,6 +867,12 @@ echo json_encode([
         'content' => $content,
     ],
     'usage' => $responseData['usage'] ?? null,
+    'inference_seconds' => $inferenceSeconds,
+    'completion_tokens_per_second' =>
+        is_int($responseData['usage']['completion_tokens'] ?? null)
+        && $inferenceSeconds > 0
+            ? $responseData['usage']['completion_tokens'] / $inferenceSeconds
+            : null,
     'finish_reason' => $responseData['choices'][0]['finish_reason'] ?? null,
     'personality_profile' => [
         'requested_id' => $personalityProfileId,
