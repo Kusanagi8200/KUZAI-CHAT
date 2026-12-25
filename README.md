@@ -1,46 +1,13 @@
 #### **`KUZAI - THE LOCAL AI`**
 
-<!-- KUZAI-EXTENSA-OPERATIONAL-START -->
-## Operational inference architecture - 2026-12-25
-
-The KUZ NETWORK uses Extensa v0.8.2 with Qwen4-35B-A3B
-(NVFP4 MoE), DFlash2 speculative decoding and INT8 KV cache
-as its primary local inference backend.
-
-- Production context capacity: 16,384 tokens.
-- Experimental context qualification: up to 131,072 tokens.
-- Local OpenAI-compatible API: 127.0.0.1:8087.
-- Dedicated systemd service: kuz-tensa.service.
-- Hardware: Intel Core i9-13900H, 32 GB RAM,
-  NVIDIA RTX 5060 Laptop GPU with 8 GB VRAM.
-- Previous llama.cpp inference service: stopped and disabled.
-- No automatic fallback.
-- REST, SSE, tool calling and controlled shutdown qualified.
-
-The 128K experimental context is not enabled in production.
-Historical llama.cpp documentation remains historical evidence.
-
-The application uses Qwen4 through Extensa, with native reasoning
-control, verified deployment specifications and a generation meter.
-
-The meter displays global engine throughput during generation,
-then individual completion tokens and average request throughput.
-Global throughput is not attributed to an individual request.
-
-The meter is centered in the command bar, with static black text
-on a white background and responsive layout.
-<!-- KUZAI-EXTENSA-OPERATIONAL-END -->
-
-
-<!-- KUZAI-INFERENCE-ARCHITECTURE -->
-**Shared inference architecture:** [Extensa / Qwen4 integration decision](INFERENCE-ARCHITECTURE.md).
-
-
 [![GITHUB](https://img.shields.io/badge/GITHUB-555555?style=flat-square&logo=github&logoColor=white)](https://github.com/Kusanagi8200/KUZAI-CHAT)&#8202;![KUZAI-CHAT](https://img.shields.io/badge/KUZAI--CHAT-FFFFFF?style=flat-square)&#8202;![LINUX](https://img.shields.io/badge/LINUX-2EA043?style=flat-square)&#8202;![APACHE2](https://img.shields.io/badge/APACHE2-2EA043?style=flat-square)&#8202;![PHP](https://img.shields.io/badge/PHP-2EA043?style=flat-square)&#8202;![LLAMA.CPP](https://img.shields.io/badge/LLAMA.CPP-2EA043?style=flat-square)&#8202;![SEARXNG](https://img.shields.io/badge/SEARXNG-2EA043?style=flat-square)&#8202;![PIPER TTS](https://img.shields.io/badge/PIPER%20TTS-555555?style=flat-square)&#8202;![1.0.0-beta.1](https://img.shields.io/badge/1.0.0--beta.1-D73A49?style=flat-square)
 [![STATUS --> 1.0.0-beta.1](https://img.shields.io/badge/STATUS-1.0.0--beta.1-7bf2ff?style=flat-square)](#project-information)
 [![DEPLOYMENT --> LOCAL, SELF-HOSTED, MODULAR](https://img.shields.io/badge/DEPLOYMENT-LOCAL%20%7C%20SELF--HOSTED%20%7C%20MODULAR-8fc4ff?style=flat-square)](#project-information)
 [![RUNTIME --> LLAMA.CPP](https://img.shields.io/badge/RUNTIME-LLAMA.CPP-c19cff?style=flat-square)](#deployment)
 [![PLATFORM --> LINUX](https://img.shields.io/badge/PLATFORM-LINUX-fbfdff?style=flat-square&logo=linux&logoColor=000000)](#deployment)
+
+
+---
 
 #### **`COMPLETE INSTALLATION OF A LOCAL, AUTONOMOUS, AND EXTENSIBLE AI ASSISTANT.`**
 
@@ -52,11 +19,17 @@ on a white background and responsive layout.
 **Release version -->** `1.0.0-beta.1`  
 **Header label -->** `A KUZ NETWORK SOLUTION - BETA 1.0.0`.
 
+
+---
+
 #### **`CURRENT DEVELOPMENT STATUS`**
 
 **STEP 08 - CLOSED / PASS (2026-12-19).** Production web search operational with Bing and Yandex. Project paused; release remains `1.0.0-beta.1`. The Qwen3-8B reference is the committed application configuration, not a fresh FHC2 runtime observation. On 2026-12-23, the FHC2 llama.cpp API at port 8080 reported `qwen3.5-9b-q4km` (8,953,803,264 parameters). This confirms the served model, not the application configuration or end-to-end chat routing. No application configuration was changed.
 
 [Development history and validation reports](#development-history)
+
+
+---
 
 #### **`WHITE PAPER`**
 
@@ -68,6 +41,9 @@ on a white background and responsive layout.
 ---
 
 <a id="project-information"></a>
+
+
+---
 
 #### **`PROJECT INFORMATION`**
 
@@ -111,6 +87,9 @@ on a white background and responsive layout.
 
 <a id="executive-summary"></a>
 
+
+---
+
 #### **`1. EXECUTIVE SUMMARY`**
 
 KUZAI AI is a local AI application and control layer that connects a browser interface to locally operated language models and supporting services.
@@ -124,6 +103,9 @@ KUZAI AI is intended for developers, technical operators, researchers, small org
 ---
 
 <a id="project-position"></a>
+
+
+---
 
 #### **`2. PROJECT POSITION`**
 
@@ -139,6 +121,9 @@ KUZAI AI provides this application layer while preserving the ability to replace
 
 <a id="objectives"></a>
 
+
+---
+
 #### **`3. CORE OBJECTIVES`**
 
 - Run language-model inference on infrastructure controlled by the operator.
@@ -152,6 +137,9 @@ KUZAI AI provides this application layer while preserving the ability to replace
 ---
 
 <a id="architecture"></a>
+
+
+---
 
 #### **`4. SYSTEM ARCHITECTURE`**
 
@@ -210,6 +198,9 @@ The validated Git-RAG architecture separates the PHP integration layer from a de
 
 <a id="capabilities"></a>
 
+
+---
+
 #### **`5. CORE CAPABILITIES`**
 
 - **LOCAL AI CHAT** - Browser-based conversation with locally generated responses, conversation context, generation interruption, session clearing, dynamic response rendering, and direct access to a local llama.cpp runtime.
@@ -228,6 +219,9 @@ The validated Git-RAG architecture separates the PHP integration layer from a de
 ---
 
 <a id="local-chat"></a>
+
+
+---
 
 #### **`6. LOCAL CHAT AND MODEL CONTROL`**
 
@@ -248,6 +242,9 @@ Model selection can therefore be based on available VRAM, system RAM, CPU perfor
 
 <a id="file-analysis"></a>
 
+
+---
+
 #### **`7. FILE UPLOAD AND ANALYSIS`**
 
 The upload module validates each file, checks its size and extension, extracts supported textual content, normalizes the result, applies configured length limits, and stores local metadata.
@@ -267,6 +264,9 @@ This enables technical analysis without transferring the source document to a re
 ---
 
 <a id="web-search"></a>
+
+
+---
 
 #### **`8. WEB SEARCH AND SOURCE CONTEXT`**
 
@@ -310,6 +310,9 @@ Search traffic may reach external search engines, but final answer generation re
 
 <a id="voice"></a>
 
+
+---
+
 #### **`9. LOCAL VOICE SYNTHESIS`**
 
 KUZAI AI includes a local speech pipeline that converts assistant responses into WAV audio without using a remote text-to-speech provider.
@@ -335,6 +338,9 @@ Displayed answers remain complete, while the spoken version is cleaned to remove
 ---
 
 <a id="profiles"></a>
+
+
+---
 
 #### **`10. CUSTOM PROFILES AND SYSTEM PROMPTS`**
 
@@ -376,6 +382,9 @@ The JSON editor provides an advanced mode for operators who want to modify the p
 ---
 
 <a id="git-rag"></a>
+
+
+---
 
 #### **`11. GIT-RAG REPOSITORY ANALYSIS`**
 
@@ -419,6 +428,9 @@ Git-RAG runs as an independent local microservice. The main KUZAI AI application
 
 <a id="runtime"></a>
 
+
+---
+
 #### **`12. RUNTIME STATUS AND SERVICE SUPERVISION`**
 
 KUZAI AI exposes local status information for the application, configured model, active model, inference endpoint, web-search service, Git-RAG service, PHP runtime, voice pipeline, and supporting infrastructure.
@@ -443,6 +455,9 @@ systemd provides startup management, dependency handling, automatic restart, ser
 ---
 
 <a id="data-flow"></a>
+
+
+---
 
 #### **`13. COMPLETE REQUEST DATA FLOW`**
 
@@ -481,6 +496,9 @@ BROWSER DISPLAY          LOCAL TTS GENERATION
 
 <a id="privacy"></a>
 
+
+---
+
 #### **`14. PRIVACY AND SECURITY MODEL`**
 
 Local inference reduces the need to transmit prompts, documents, source code, repository context, and private operational data to an external AI API.
@@ -509,6 +527,9 @@ Git-RAG write operations require particular attention because an edit, commit, p
 ---
 
 <a id="deployment"></a>
+
+
+---
 
 #### **`15. DEPLOYMENT STACK`**
 
@@ -546,6 +567,9 @@ REPOSITORY LAYER     GIT + LOCAL INDEXES + BACKUPS
 
 <a id="use-cases"></a>
 
+
+---
+
 #### **`16. USE CASES`**
 
 - Private technical assistance.
@@ -563,6 +587,9 @@ REPOSITORY LAYER     GIT + LOCAL INDEXES + BACKUPS
 ---
 
 <a id="limitations"></a>
+
+
+---
 
 #### **`17. CURRENT LIMITATIONS`**
 
@@ -584,6 +611,9 @@ KUZAI AI is an evolving beta project. Owning the stack also means owning its val
 ---
 
 <a id="development-history"></a>
+
+
+---
 
 #### **`DEVELOPMENT HISTORY - STEP 08`**
 
@@ -618,6 +648,9 @@ KUZAI AI is an evolving beta project. Owning the stack also means owning its val
 
 <a id="roadmap"></a>
 
+
+---
+
 #### **`18. DEVELOPMENT ROADMAP`**
 
 - Incremental repository indexing.
@@ -647,6 +680,9 @@ KUZAI AI is an evolving beta project. Owning the stack also means owning its val
 ---
 
 <a id="conclusion"></a>
+
+
+---
 
 #### **`19. CONCLUSION`**
 
