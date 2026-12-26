@@ -28,15 +28,6 @@ KUZAI-CHAT is the browser-based local AI application of THE KUZ NETWORK. It uses
 
 ---
 
-#### **`WHITE PAPER`**
-
-
-> #### **`LOCAL AI IS NOT JUST ABOUT RUNNING A MODEL. IT IS ABOUT OWNING THE FULL STACK.`**
-
-**KUZAI AI is a self-hosted local artificial intelligence control layer designed to keep models, prompts, files, repositories, voice generation, search workflows, and runtime services under the direct control of the operator.**
-
----
-
 <a id="contents"></a>
 
 #### **`TABLE OF CONTENTS`**
