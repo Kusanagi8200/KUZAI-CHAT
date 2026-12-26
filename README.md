@@ -22,15 +22,6 @@
 
 ---
 
-#### **`CURRENT DEVELOPMENT STATUS`**
-
-**STEP 08 - CLOSED / PASS (2026-12-19).** Production web search operational with Bing and Yandex. Project paused; release remains `1.0.0-beta.1`. The Qwen3-8B reference is the committed application configuration, not a fresh FHC2 runtime observation. On 2026-12-23, the FHC2 llama.cpp API at port 8080 reported `qwen3.5-9b-q4km` (8,953,803,264 parameters). This confirms the served model, not the application configuration or end-to-end chat routing. No application configuration was changed.
-
-[Development history and validation reports](#development-history)
-
-
----
-
 #### **`WHITE PAPER`**
 
 
@@ -40,8 +31,31 @@
 
 ---
 
+<a id="contents"></a>
+
+#### **`TABLE OF CONTENTS`**
+
+Select a section to expand or collapse its contents. All sections are closed by default.
+
+<details>
+<summary><strong><code>CURRENT DEVELOPMENT STATUS</code></strong></summary>
+
+---
+
+#### **`CURRENT DEVELOPMENT STATUS`**
+
+**STEP 08 - CLOSED / PASS (2026-12-19).** Production web search operational with Bing and Yandex. Project paused; release remains `1.0.0-beta.1`. The Qwen3-8B reference is the committed application configuration, not a fresh FHC2 runtime observation. On 2026-12-23, the FHC2 llama.cpp API at port 8080 reported `qwen3.5-9b-q4km` (8,953,803,264 parameters). This confirms the served model, not the application configuration or end-to-end chat routing. No application configuration was changed.
+
+[Development history and validation reports](#development-history)
+
+
+
+</details>
+
 <a id="project-information"></a>
 
+<details>
+<summary><strong><code>PROJECT INFORMATION</code></strong></summary>
 
 ---
 
@@ -58,35 +72,13 @@
 | **VOICE** | PIPER TTS / ESPEAK FALLBACK |
 | **DIRECTION** | OPEN SOURCE / PRIVATE RUNTIME |
 
----
 
-#### **`CONTENTS`**
-
-- [1. EXECUTIVE SUMMARY](#executive-summary)
-- [2. PROJECT POSITION](#project-position)
-- [3. CORE OBJECTIVES](#objectives)
-- [4. SYSTEM ARCHITECTURE](#architecture)
-- [5. CORE CAPABILITIES](#capabilities)
-- [6. LOCAL CHAT AND MODEL CONTROL](#local-chat)
-- [7. FILE UPLOAD AND ANALYSIS](#file-analysis)
-- [8. WEB SEARCH AND SOURCE CONTEXT](#web-search)
-- [9. LOCAL VOICE SYNTHESIS](#voice)
-- [10. CUSTOM PROFILES AND SYSTEM PROMPTS](#profiles)
-- [11. GIT-RAG REPOSITORY ANALYSIS](#git-rag)
-- [12. RUNTIME STATUS AND SERVICE SUPERVISION](#runtime)
-- [13. COMPLETE REQUEST DATA FLOW](#data-flow)
-- [14. PRIVACY AND SECURITY MODEL](#privacy)
-- [15. DEPLOYMENT STACK](#deployment)
-- [16. USE CASES](#use-cases)
-- [17. CURRENT LIMITATIONS](#limitations)
-- [DEVELOPMENT HISTORY - STEP 08](#development-history)
-- [18. DEVELOPMENT ROADMAP](#roadmap)
-- [19. CONCLUSION](#conclusion)
-
----
+</details>
 
 <a id="executive-summary"></a>
 
+<details>
+<summary><strong><code>1. EXECUTIVE SUMMARY</code></strong></summary>
 
 ---
 
@@ -100,10 +92,13 @@ The system is designed around open, auditable, reproducible, and replaceable com
 
 KUZAI AI is intended for developers, technical operators, researchers, small organizations, private infrastructures, and users who require greater control over their AI environment.
 
----
+
+</details>
 
 <a id="project-position"></a>
 
+<details>
+<summary><strong><code>2. PROJECT POSITION</code></strong></summary>
 
 ---
 
@@ -117,10 +112,13 @@ KUZAI AI provides this application layer while preserving the ability to replace
 
 > **The operator must remain in control of the model, the prompt, the files, the runtime, the services, and the evolution of the system.**
 
----
+
+</details>
 
 <a id="objectives"></a>
 
+<details>
+<summary><strong><code>3. CORE OBJECTIVES</code></strong></summary>
 
 ---
 
@@ -134,10 +132,13 @@ KUZAI AI provides this application layer while preserving the ability to replace
 - Allow the platform to evolve progressively through optional modules.
 - Support reproducible deployments and transparent infrastructure management.
 
----
+
+</details>
 
 <a id="architecture"></a>
 
+<details>
+<summary><strong><code>4. SYSTEM ARCHITECTURE</code></strong></summary>
 
 ---
 
@@ -194,10 +195,13 @@ The validated Git-RAG architecture separates the PHP integration layer from a de
 +--------------------------------------------------------------------------------------------------+
 ```
 
----
+
+</details>
 
 <a id="capabilities"></a>
 
+<details>
+<summary><strong><code>5. CORE CAPABILITIES</code></strong></summary>
 
 ---
 
@@ -216,10 +220,13 @@ The validated Git-RAG architecture separates the PHP integration layer from a de
 - **RUNTIME STATUS** - Application, model, endpoint, service, repository, and health information exposed through local APIs, systemd supervision, logs, and standard Linux diagnostic tools.
 - **LOCAL STORAGE** - Uploaded files, profiles, generated voice files, repository metadata, indexes, backups, and application state remain on operator-controlled storage.
 
----
+
+</details>
 
 <a id="local-chat"></a>
 
+<details>
+<summary><strong><code>6. LOCAL CHAT AND MODEL CONTROL</code></strong></summary>
 
 ---
 
@@ -238,10 +245,13 @@ Model selection can therefore be based on available VRAM, system RAM, CPU perfor
 - Runtime parameters can be adjusted independently of the interface.
 - The model endpoint can remain bound to loopback or a private network.
 
----
+
+</details>
 
 <a id="file-analysis"></a>
 
+<details>
+<summary><strong><code>7. FILE UPLOAD AND ANALYSIS</code></strong></summary>
 
 ---
 
@@ -261,10 +271,13 @@ This enables technical analysis without transferring the source document to a re
 - Technical-document summarization.
 - Incident and troubleshooting context injection.
 
----
+
+</details>
 
 <a id="web-search"></a>
 
+<details>
+<summary><strong><code>8. WEB SEARCH AND SOURCE CONTEXT</code></strong></summary>
 
 ---
 
@@ -306,10 +319,13 @@ Search traffic may reach external search engines, but final answer generation re
 - Local fallback when automatic web search fails.
 - Final inference through the local llama.cpp runtime.
 
----
+
+</details>
 
 <a id="voice"></a>
 
+<details>
+<summary><strong><code>9. LOCAL VOICE SYNTHESIS</code></strong></summary>
 
 ---
 
@@ -335,10 +351,13 @@ Displayed answers remain complete, while the spoken version is cleaned to remove
 - Removal of URLs, source lists, commands, paths, code blocks, and technical noise.
 - Local browser-state persistence for voice mode.
 
----
+
+</details>
 
 <a id="profiles"></a>
 
+<details>
+<summary><strong><code>10. CUSTOM PROFILES AND SYSTEM PROMPTS</code></strong></summary>
 
 ---
 
@@ -379,10 +398,13 @@ KUZAI now separates profile management from profile editing through two dedicate
 
 The JSON editor provides an advanced mode for operators who want to modify the profile document directly instead of using only the structured form.
 
----
+
+</details>
 
 <a id="git-rag"></a>
 
+<details>
+<summary><strong><code>11. GIT-RAG REPOSITORY ANALYSIS</code></strong></summary>
 
 ---
 
@@ -424,10 +446,13 @@ Git-RAG runs as an independent local microservice. The main KUZAI AI application
 - Manual repository reindexing.
 - Reindex progress and results including chunk count, skipped chunks, and indexing duration.
 
----
+
+</details>
 
 <a id="runtime"></a>
 
+<details>
+<summary><strong><code>12. RUNTIME STATUS AND SERVICE SUPERVISION</code></strong></summary>
 
 ---
 
@@ -452,10 +477,13 @@ systemd provides startup management, dependency handling, automatic restart, ser
 - Application version and environment information.
 - Repository readiness and indexing status.
 
----
+
+</details>
 
 <a id="data-flow"></a>
 
+<details>
+<summary><strong><code>13. COMPLETE REQUEST DATA FLOW</code></strong></summary>
 
 ---
 
@@ -492,10 +520,13 @@ TEXT RESPONSE
 BROWSER DISPLAY          LOCAL TTS GENERATION
 ```
 
----
+
+</details>
 
 <a id="privacy"></a>
 
+<details>
+<summary><strong><code>14. PRIVACY AND SECURITY MODEL</code></strong></summary>
 
 ---
 
@@ -524,10 +555,13 @@ Git-RAG write operations require particular attention because an edit, commit, p
 - Apply controlled backup, retention, and restoration policies.
 - Validate every optional external integration.
 
----
+
+</details>
 
 <a id="deployment"></a>
 
+<details>
+<summary><strong><code>15. DEPLOYMENT STACK</code></strong></summary>
 
 ---
 
@@ -563,10 +597,13 @@ LOCAL STORAGE        FILESYSTEM
 REPOSITORY LAYER     GIT + LOCAL INDEXES + BACKUPS
 ```
 
----
+
+</details>
 
 <a id="use-cases"></a>
 
+<details>
+<summary><strong><code>16. USE CASES</code></strong></summary>
 
 ---
 
@@ -584,10 +621,13 @@ REPOSITORY LAYER     GIT + LOCAL INDEXES + BACKUPS
 - Evaluation of open-weight language models.
 - Controlled development of retrieval and agentic workflows.
 
----
+
+</details>
 
 <a id="limitations"></a>
 
+<details>
+<summary><strong><code>17. CURRENT LIMITATIONS</code></strong></summary>
 
 ---
 
@@ -608,10 +648,13 @@ KUZAI AI is an evolving beta project. Owning the stack also means owning its val
 - The platform requires active Linux system administration and maintenance.
 - Feature parity with large commercial AI platforms is not guaranteed.
 
----
+
+</details>
 
 <a id="development-history"></a>
 
+<details>
+<summary><strong><code>DEVELOPMENT HISTORY - STEP 08</code></strong></summary>
 
 ---
 
@@ -644,10 +687,13 @@ KUZAI AI is an evolving beta project. Owning the stack also means owning its val
 
 **Evidence:** [STEP 08 historical reports](https://github.com/Kusanagi8200/KUZAI-CHAT/tree/a29e5ff59b824b1591392a35fdc66147e9a72308/reports/assistant-results/history) · [FINAL GOGIT report](https://github.com/Kusanagi8200/KUZAI-CHAT/blob/a29e5ff59b824b1591392a35fdc66147e9a72308/reports/assistant-results/latest.json) · [Technical installation guide](KUZAI-INSTALL-DEV.md).
 
----
+
+</details>
 
 <a id="roadmap"></a>
 
+<details>
+<summary><strong><code>18. DEVELOPMENT ROADMAP</code></strong></summary>
 
 ---
 
@@ -677,10 +723,13 @@ KUZAI AI is an evolving beta project. Owning the stack also means owning its val
 - Controlled agentic workflows.
 - Multi-node local AI orchestration.
 
----
+
+</details>
 
 <a id="conclusion"></a>
 
+<details>
+<summary><strong><code>19. CONCLUSION</code></strong></summary>
 
 ---
 
@@ -695,6 +744,12 @@ Its modular architecture keeps the model runtime, search engine, voice engine, r
 The objective is not to freeze every component. The objective is to ensure that each component can remain auditable, maintainable, replaceable, and controlled by the operator.
 
 > **KUZAI AI is not only a local chatbot. It is a foundation for independently operated AI infrastructure.**
+
+
+</details>
+
+<details>
+<summary><strong><code>THE KUZ NETWORK MAINTENANCE</code></strong></summary>
 
 ---
 
@@ -715,6 +770,9 @@ The ChatGPT operator command `MAJ-THEKUZNETWORK` coordinates review of all nine 
 Each invocation audits current code/configuration dependencies, README files, current documentation and cross-project links. Repositories with no verified change are reported as `NO CHANGE`; frozen historical evidence is not rewritten.
 
 See [MAJ-THEKUZNETWORK.md](MAJ-THEKUZNETWORK.md).
+
+
+</details>
 
 ---
 
