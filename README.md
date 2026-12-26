@@ -1,15 +1,21 @@
 #### **`KUZAI - THE LOCAL AI`**
 
-[![GITHUB](https://img.shields.io/badge/GITHUB-555555?style=flat-square&logo=github&logoColor=white)](https://github.com/Kusanagi8200/KUZAI-CHAT)&#8202;![KUZAI-CHAT](https://img.shields.io/badge/KUZAI--CHAT-FFFFFF?style=flat-square)&#8202;![LINUX](https://img.shields.io/badge/LINUX-2EA043?style=flat-square)&#8202;![APACHE2](https://img.shields.io/badge/APACHE2-2EA043?style=flat-square)&#8202;![PHP](https://img.shields.io/badge/PHP-2EA043?style=flat-square)&#8202;![LLAMA.CPP](https://img.shields.io/badge/LLAMA.CPP-2EA043?style=flat-square)&#8202;![SEARXNG](https://img.shields.io/badge/SEARXNG-2EA043?style=flat-square)&#8202;![PIPER TTS](https://img.shields.io/badge/PIPER%20TTS-555555?style=flat-square)&#8202;![1.0.0-beta.1](https://img.shields.io/badge/1.0.0--beta.1-D73A49?style=flat-square)
+[![GITHUB](https://img.shields.io/badge/GITHUB-555555?style=flat-square&logo=github&logoColor=white)](https://github.com/Kusanagi8200/KUZAI-CHAT)&#8202;![KUZAI-CHAT](https://img.shields.io/badge/KUZAI--CHAT-FFFFFF?style=flat-square)&#8202;![LINUX](https://img.shields.io/badge/LINUX-2EA043?style=flat-square)&#8202;![APACHE2](https://img.shields.io/badge/APACHE2-2EA043?style=flat-square)&#8202;![PHP](https://img.shields.io/badge/PHP-2EA043?style=flat-square)&#8202;![EXTENSA](https://img.shields.io/badge/EXTENSA-v0.8.2-2EA043?style=flat-square)&#8202;![QWEN4-35B-A3B](https://img.shields.io/badge/QWEN4--35B--A3B-NVFP4-2EA043?style=flat-square)&#8202;![SEARXNG](https://img.shields.io/badge/SEARXNG-2EA043?style=flat-square)&#8202;![PIPER TTS](https://img.shields.io/badge/PIPER%20TTS-555555?style=flat-square)&#8202;![1.0.0-beta.1](https://img.shields.io/badge/1.0.0--beta.1-D73A49?style=flat-square)
 [![STATUS --> 1.0.0-beta.1](https://img.shields.io/badge/STATUS-1.0.0--beta.1-7bf2ff?style=flat-square)](#project-information)
 [![DEPLOYMENT --> LOCAL, SELF-HOSTED, MODULAR](https://img.shields.io/badge/DEPLOYMENT-LOCAL%20%7C%20SELF--HOSTED%20%7C%20MODULAR-8fc4ff?style=flat-square)](#project-information)
-[![RUNTIME --> LLAMA.CPP](https://img.shields.io/badge/RUNTIME-LLAMA.CPP-c19cff?style=flat-square)](#deployment)
+[![RUNTIME --> EXTENSA](https://img.shields.io/badge/RUNTIME-EXTENSA-c19cff?style=flat-square)](#deployment)
 [![PLATFORM --> LINUX](https://img.shields.io/badge/PLATFORM-LINUX-fbfdff?style=flat-square&logo=linux&logoColor=000000)](#deployment)
 
 
 ---
 
-#### **`COMPLETE INSTALLATION OF A LOCAL, AUTONOMOUS, AND EXTENSIBLE AI ASSISTANT.`**
+#### **`PRIVATE, SELF-HOSTED LOCAL AI ASSISTANT`**
+
+KUZAI-CHAT is the browser-based local AI application of THE KUZ NETWORK. It uses the shared KUZ-TENSA inference service with Extensa v0.8.2, Qwen4-35B-A3B NVFP4, DFlash2 and INT8 KV cache. It combines streaming chat, file analysis, SearXNG search, Piper voice synthesis, configurable assistant profiles and Git-RAG workflows under local operator control.
+
+<p align="center">
+  <img src="./%20KUZAI-CHAT.png" alt="KUZAI-CHAT - local AI application interface" width="100%">
+</p>
 
 
 
@@ -44,7 +50,9 @@ Select a section to expand or collapse its contents. All sections are closed by 
 
 #### **`CURRENT DEVELOPMENT STATUS`**
 
-**STEP 08 - CLOSED / PASS (2026-12-19).** Production web search operational with Bing and Yandex. Project paused; release remains `1.0.0-beta.1`. The Qwen3-8B reference is the committed application configuration, not a fresh FHC2 runtime observation. On 2026-12-23, the FHC2 llama.cpp API at port 8080 reported `qwen3.5-9b-q4km` (8,953,803,264 parameters). This confirms the served model, not the application configuration or end-to-end chat routing. No application configuration was changed.
+**CURRENT INFERENCE ARCHITECTURE (2026-12-25).** Extensa v0.8.2 and Qwen4-35B-A3B NVFP4 are the active inference stack, with 16,384-token production context, native reasoning control and a generation meter. REST and SSE are qualified at engine level. Git-RAG embedding compatibility remains a separate qualification scope. See [shared inference architecture](INFERENCE-ARCHITECTURE.md).
+
+**HISTORICAL STEP 08 - CLOSED / PASS (2026-12-19).** Production web search operational with Bing and Yandex. Project paused; release remains `1.0.0-beta.1`. The Qwen3-8B reference is the committed application configuration, not a fresh FHC2 runtime observation. On 2026-12-23, the FHC2 llama.cpp API at port 8080 reported `qwen3.5-9b-q4km` (8,953,803,264 parameters). This confirms the served model, not the application configuration or end-to-end chat routing. No application configuration was changed.
 
 [Development history and validation reports](#development-history)
 
@@ -67,7 +75,7 @@ Select a section to expand or collapse its contents. All sections are closed by 
 | **ECOSYSTEM** | KUZ NETWORK |
 | **STATUS** | 1.0.0-beta.1 |
 | **DEPLOYMENT** | LOCAL / SELF-HOSTED / MODULAR |
-| **INFERENCE** | LOCAL LLAMA.CPP RUNTIME |
+| **INFERENCE** | EXTENSA v0.8.2 / QWEN4-35B-A3B NVFP4 |
 | **WEB SEARCH** | LOCAL SEARXNG SERVICE |
 | **VOICE** | PIPER TTS / ESPEAK FALLBACK |
 | **DIRECTION** | OPEN SOURCE / PRIVATE RUNTIME |
@@ -88,7 +96,7 @@ KUZAI AI is a local AI application and control layer that connects a browser int
 
 The project does not define local AI as a model running behind a basic chat interface. It treats local AI as a complete technical chain including inference, prompt control, file processing, web-assisted research, voice synthesis, repository retrieval, storage, runtime supervision, and user controls.
 
-The system is designed around open, auditable, reproducible, and replaceable components. Its current architecture combines Linux, Apache2, PHP, JavaScript, llama.cpp, SearXNG, Piper TTS, eSpeak NG, local storage, Git, and systemd-managed services.
+The system is designed around open, auditable, reproducible, and replaceable components. Its current architecture combines Linux, Apache2, PHP, JavaScript, Extensa, SearXNG, Piper TTS, eSpeak NG, local storage, Git, and systemd-managed services.
 
 KUZAI AI is intended for developers, technical operators, researchers, small organizations, private infrastructures, and users who require greater control over their AI environment.
 
@@ -144,7 +152,7 @@ KUZAI AI provides this application layer while preserving the ability to replace
 
 #### **`4. SYSTEM ARCHITECTURE`**
 
-KUZAI AI uses a browser-based frontend, a PHP application layer, and a local OpenAI-compatible inference endpoint provided by llama.cpp.
+KUZAI AI uses a browser-based frontend, a PHP application layer, and a local OpenAI-compatible inference endpoint provided by Extensa.
 
 Optional services extend the local model with web results, uploaded documents, repository context, local speech generation, vector embeddings, repository editing, and controlled Git operations.
 
@@ -167,7 +175,7 @@ The validated Git-RAG architecture separates the PHP integration layer from a de
         |                        |                        |                        |
         v                        v                        v                        v
 +----------------------+ +----------------------+ +----------------------+ +----------------------+
-| LLAMA.CPP INFERENCE  | | FILE PROCESSING      | | SEARXNG WEB SEARCH   | | PIPER / ESPEAK       |
+| EXTENSA INFERENCE    | | FILE PROCESSING      | | SEARXNG WEB SEARCH   | | PIPER / ESPEAK       |
 | 127.0.0.1:8080       | | LOCAL STORAGE        | | SOURCE CONTEXT       | | LOCAL AUDIO OUTPUT    |
 +----------------------+ +----------------------+ +----------------------+ +----------------------+
                                                 |
@@ -183,7 +191,7 @@ The validated Git-RAG architecture separates the PHP integration layer from a de
                      |                                                    |
                      v                                                    v
 +----------------------------------------------+     +----------------------------------------------+
-| LLAMA.CPP EMBEDDINGS /V1/EMBEDDINGS          |     | LOCAL GIT REPOSITORIES                       |
+| EMBEDDINGS (QUALIFICATION PENDING)          |     | LOCAL GIT REPOSITORIES                       |
 | LOCAL VECTOR INDEX                           |     | READ / EDIT / BACKUP                         |
 | RELEVANT SOURCE CHUNKS                       |     | STATUS / DIFF / COMMIT                       |
 |                                              |     | PUSH / PULL --FF-ONLY / REINDEX              |
@@ -191,7 +199,7 @@ The validated Git-RAG architecture separates the PHP integration layer from a de
                      |
                      v
 +--------------------------------------------------------------------------------------------------+
-| CHAT CONTEXT INJECTION -> LOCAL LLAMA.CPP INFERENCE -> TEXT RESPONSE -> BROWSER / LOCAL TTS      |
+| CHAT CONTEXT INJECTION -> LOCAL EXTENSA INFERENCE -> TEXT RESPONSE -> BROWSER / LOCAL TTS      |
 +--------------------------------------------------------------------------------------------------+
 ```
 
@@ -207,8 +215,8 @@ The validated Git-RAG architecture separates the PHP integration layer from a de
 
 #### **`5. CORE CAPABILITIES`**
 
-- **LOCAL AI CHAT** - Browser-based conversation with locally generated responses, conversation context, generation interruption, session clearing, dynamic response rendering, and direct access to a local llama.cpp runtime.
-- **LOCAL MODEL RUNTIME** - OpenAI-compatible local inference through llama.cpp with replaceable GGUF models selected according to hardware, language, context, performance, quantization, and licensing requirements.
+- **LOCAL AI CHAT** - Browser-based conversation with locally generated responses, conversation context, generation interruption, session clearing, dynamic response rendering, and direct access to the shared local Extensa runtime.
+- **LOCAL MODEL RUNTIME** - OpenAI-compatible local inference through Extensa with Qwen4-35B-A3B NVFP4, DFlash2 and INT8 KV cache.
 - **FILE UPLOAD AND ANALYSIS** - Server-side upload, validation, textual extraction, local storage, and prompt-context injection for source code, logs, JSON, CSV, configuration files, scripts, markup, and technical documents.
 - **LOCAL WEB SEARCH** - Locally hosted SearXNG search with result filtering, source URL extraction, contextual prompt injection, and an explicit WEB OFF or WEB ON operating mode.
 - **SOURCE-AWARE ANSWERS** - Selected web results are transformed into structured model context so that locally generated answers can retain and display the original source URLs.
@@ -289,7 +297,7 @@ The search API receives the query, requests results from SearXNG, extracts title
 
 WEB OFF keeps the request inside local model knowledge, uploaded files, active profiles, conversation history, and any other locally selected context.
 
-WEB ON automatically performs web search before final generation, displays the selected sources, and injects their context into the request sent to llama.cpp.
+WEB ON automatically performs web search before final generation, displays the selected sources, and injects their context into the request sent to Extensa.
 
 Search traffic may reach external search engines, but final answer generation remains local.
 
@@ -317,7 +325,7 @@ Search traffic may reach external search engines, but final answer generation re
 - Source URL preservation.
 - Prompt-context injection.
 - Local fallback when automatic web search fails.
-- Final inference through the local llama.cpp runtime.
+- Final inference through the local Extensa runtime.
 
 
 </details>
@@ -414,7 +422,7 @@ Git-RAG is an optional local retrieval and repository workspace module designed 
 
 The service exposes repository selection, active branch information, readiness status, file inventory, file sizes, text or binary classification, file reading, controlled editing, and timestamped backups before modification.
 
-Repository content is indexed locally and can be retrieved through local embeddings generated by the llama.cpp embeddings endpoint. Selected source context is then injected into the chat request.
+Repository content is indexed locally for retrieval and chat context injection. The historical llama.cpp embedding endpoint is not assumed compatible with Extensa; embedding integration requires separate qualification.
 
 Validated Git operations include status, diff, commit, push, fast-forward-only pull, and explicit reindexing. Write operations remain deliberate and separate from ordinary chat requests.
 
@@ -425,7 +433,7 @@ Git-RAG runs as an independent local microservice. The main KUZAI AI application
 - Single active repository workspace.
 - Active branch and repository readiness information.
 - Code, Markdown, text, JSON, YAML, configuration, and log indexing.
-- Local embedding generation through llama.cpp.
+- Local embedding generation (backend compatibility requires separate qualification).
 - Repository context injection into chat requests.
 - Independent local service on 127.0.0.1 --> 8890.
 - Dedicated standalone GIT-RAG repository management interface.
@@ -464,7 +472,7 @@ The runtime interface is primarily a supervision and diagnostic layer. It does n
 
 systemd provides startup management, dependency handling, automatic restart, service status inspection, and journal-based diagnostics.
 
-- llama.cpp health, endpoint, and active-model checks.
+- Extensa health, endpoint, and active-model checks.
 - Inference service verification on 127.0.0.1 --> 8080.
 - SearXNG verification on 127.0.0.1 --> 8888.
 - Git-RAG verification on 127.0.0.1 --> 8890.
@@ -509,7 +517,7 @@ WEB SEARCH CONTEXT
 GIT-RAG REPOSITORY CONTEXT
         |
         v
-LOCAL LLAMA.CPP INFERENCE
+LOCAL EXTENSA INFERENCE
         |
         v
 TEXT RESPONSE
@@ -569,7 +577,7 @@ Git-RAG write operations require particular attention because an edit, commit, p
 
 The application can run on a workstation, development computer, dedicated GPU host, private LAN server, or small organizational infrastructure.
 
-The reference deployment uses Ubuntu, Apache, PHP, llama.cpp, SearXNG, Piper, Git, and an independent local Git-RAG service.
+The reference deployment uses Ubuntu, Apache, PHP, Extensa, SearXNG, Piper, Git, and an independent local Git-RAG service.
 
 Performance depends on the selected model, context size, quantization, CPU, RAM, GPU, VRAM, storage, embedding workload, and runtime parameters.
 
@@ -580,11 +588,11 @@ OPERATING SYSTEM     UBUNTU 24.04 LTS / LINUX
 WEB SERVER           APACHE2
 BACKEND              PHP 8.4
 FRONTEND             HTML / CSS / JAVASCRIPT
-LLM RUNTIME          LLAMA.CPP OPENAI-COMPATIBLE API
-REFERENCE MODEL      QWEN3-8B Q5_K_M
-MODEL FORMAT         GGUF
-INFERENCE ENDPOINT   127.0.0.1:8080
-EMBEDDINGS           LLAMA.CPP /V1/EMBEDDINGS
+LLM RUNTIME          EXTENSA v0.8.2 OPENAI-COMPATIBLE API
+REFERENCE MODEL      QWEN4-35B-A3B NVFP4
+MODEL FORMAT         NVFP4
+INFERENCE ENDPOINT   127.0.0.1:8087
+EMBEDDINGS           SEPARATE QUALIFICATION REQUIRED
 WEB SEARCH           SEARXNG
 SEARCH ENDPOINT      127.0.0.1:8888
 GIT-RAG SERVICE      LOCAL PYTHON MICROSERVICE
