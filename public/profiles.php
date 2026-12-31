@@ -1126,7 +1126,7 @@ $model = htmlspecialchars((string)($config['llm']['model'] ?? 'LOCAL MODEL'), EN
 
     <footer class="site-footer site-footer--dynamic app-site-footer" aria-label="KUZ Network footer" style="margin-top: 0 !important; margin-bottom: 0 !important;">
         <div class="site-footer__inner">
-            <p class="site-footer__text">THE KUZ NETWORK - @2026 / BUILD LOCAL / KEEP CONTROL / OWN THE STACK</p>
+            <p class="site-footer__text">THE KUZ NETWORK - @2027 / BUILD LOCAL / KEEP CONTROL / OWN THE STACK</p>
         </div>
     </footer>
 </div>

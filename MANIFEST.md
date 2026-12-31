@@ -61,4 +61,4 @@ The historical exported SearXNG configuration is not the validated production co
 
 ---
 
-##### **`THE KUZ NETWORK - KUSANAGI8200 - @2026`**
+##### **`THE KUZ NETWORK - KUSANAGI8200 - @2027`**

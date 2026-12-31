@@ -2175,7 +2175,7 @@ body.personality-page-body
 
     <footer class="site-footer site-footer--dynamic app-site-footer" aria-label="KUZ Network footer">
         <div class="site-footer__inner">
-            <p class="site-footer__text">THE KUZ NETWORK - @2026 / BUILD LOCAL / KEEP CONTROL / OWN THE STACK</p>
+            <p class="site-footer__text">THE KUZ NETWORK - @2027 / BUILD LOCAL / KEEP CONTROL / OWN THE STACK</p>
         </div>
     </footer>
 </div>
